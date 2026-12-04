@@ -1,0 +1,633 @@
+{
+  "mode": "intersection_top10_per_day",
+  "generated_at_utc": "2026-12-04 22:04:19",
+  "timezone": "Asia/Taipei",
+  "params": {
+    "days": 2,
+    "top_n": 10
+  },
+  "trading_dates": [
+    "2026-12-04",
+    "2026-12-03"
+  ],
+  "count_intersection": 3,
+  "stocks": [
+    {
+      "stock_id": "00981A",
+      "stock_name": "主動統一台股增長",
+      "total_net_buy": 133944,
+      "avg_net_buy": 66972.0,
+      "per_day": {
+        "day1": {
+          "date": "2026-12-04",
+          "rank": 2,
+          "net_buy_lots": 56735
+        },
+        "day2": {
+          "date": "2026-12-03",
+          "rank": 2,
+          "net_buy_lots": 77209
+        }
+      }
+    },
+    {
+      "stock_id": "00403A",
+      "stock_name": "主動統一升級50  ",
+      "total_net_buy": 65833,
+      "avg_net_buy": 32916.5,
+      "per_day": {
+        "day1": {
+          "date": "2026-12-04",
+          "rank": 5,
+          "net_buy_lots": 7955
+        },
+        "day2": {
+          "date": "2026-12-03",
+          "rank": 3,
+          "net_buy_lots": 57878
+        }
+      }
+    },
+    {
+      "stock_id": "00631L",
+      "stock_name": "元大台灣50正2   ",
+      "total_net_buy": 46136,
+      "avg_net_buy": 23068.0,
+      "per_day": {
+        "day1": {
+          "date": "2026-12-04",
+          "rank": 3,
+          "net_buy_lots": 21682
+        },
+        "day2": {
+          "date": "2026-12-03",
+          "rank": 5,
+          "net_buy_lots": 24454
+        }
+      }
+    }
+  ],
+  "news_trend": {
+    "summary": "近期新聞聚焦美國晶片投資與地緣政治、AI 安全與量子防護、以及美國消費者信心與通膨預期三大主線。美國政府與企業持續推動台積電在亞利桑那擴廠，總投資額近 2650 億美元，顯示半導體供應鏈回流與美國晶片自給政策加速，同時川普出席相關儀式提升政治支持，提升市場對美國高科技資本支出的風險偏好。AI 相關安全議題升溫，量子密碼防護與後量子加密需求被呼籲立即部署，顯示資安成本上升與相關供應鏈投資機會。美國12月消費者信心創十個月新高，通膨預期降溫但仍有利率上升預期，短期內可能支撐美元指數與全球資金流向風險資產，台股受美股波動及半導體相關消息影響呈現震盪。",
+    "themes": [
+      "半導體供應鏈回流",
+      "AI 資安與量子防護",
+      "美國消費信心與利率預期"
+    ],
+    "headline_count": 86,
+    "source_count": 8,
+    "time": "2026-12-05 05:59"
+  },
+  "ai_analysis": [
+    {
+      "ticker": "00981A",
+      "name": "主動統一台股增長",
+      "verdict": "謹慎觀察",
+      "confidence": "中",
+      "reasons": [
+        "近期研究指出主動式ETF在本月跌幅近15%，抗跌表現不佳",
+        "大盤波動加劇，ETF追蹤指數受整體市場情緒影響較大"
+      ],
+      "warning": "若大盤持續下跌，淨值可能快速縮水",
+      "next_check": "下週一",
+      "data_quality": "有限",
+      "net_buy_lots": 133944,
+      "is_etf": true
+    },
+    {
+      "ticker": "00403A",
+      "name": "主動統一升級50  ",
+      "verdict": "謹慎觀察",
+      "confidence": "中",
+      "reasons": [
+        "近期新聞指出主動式ETF在本月跌幅近15%，顯示市場波動較大",
+        "該ETF追蹤的指數受大盤走勢影響，若大盤回穩或政策面有正面訊號，可能受惠"
+      ],
+      "warning": "市場波動可能導致淨值快速下跌",
+      "next_check": "本月月底",
+      "data_quality": "有限",
+      "net_buy_lots": 65833,
+      "is_etf": true
+    },
+    {
+      "ticker": "00631L",
+      "name": "元大台灣50正2",
+      "verdict": "謹慎觀察",
+      "confidence": "中",
+      "reasons": [
+        "台灣50指數受惠科技股營收強勁，華邦電營收突破300億年增200%顯示產業動能上升",
+        "大盤近期波動，ETF波動率較高，需觀察整體市場情緒與殖利率變化"
+      ],
+      "warning": "若大盤持續下跌，ETF淨值可能快速回落",
+      "next_check": "下週一",
+      "data_quality": "有限",
+      "net_buy_lots": 46136,
+      "is_etf": true
+    }
+  ],
+  "ai_analysis_time": "2026-12-05 05:59",
+  "insti_signal": {
+    "buy": [
+      {
+        "stock_id": "6213",
+        "stock_name": "聯茂",
+        "foreign_net": 2504,
+        "trust_net": 641,
+        "ft_net": 3145,
+        "date": "20261204"
+      },
+      {
+        "stock_id": "3231",
+        "stock_name": "緯創",
+        "foreign_net": 1504,
+        "trust_net": 921,
+        "ft_net": 2425,
+        "date": "20261204"
+      },
+      {
+        "stock_id": "2603",
+        "stock_name": "長榮",
+        "foreign_net": 1765,
+        "trust_net": 211,
+        "ft_net": 1976,
+        "date": "20261204"
+      },
+      {
+        "stock_id": "4576",
+        "stock_name": "大銀微系統",
+        "foreign_net": 1850,
+        "trust_net": 49,
+        "ft_net": 1899,
+        "date": "20261204"
+      },
+      {
+        "stock_id": "9933",
+        "stock_name": "中鼎",
+        "foreign_net": 1523,
+        "trust_net": 142,
+        "ft_net": 1665,
+        "date": "20261204"
+      },
+      {
+        "stock_id": "1229",
+        "stock_name": "聯華",
+        "foreign_net": 1268,
+        "trust_net": 11,
+        "ft_net": 1279,
+        "date": "20261204"
+      },
+      {
+        "stock_id": "3661",
+        "stock_name": "世芯-KY",
+        "foreign_net": 616,
+        "trust_net": 352,
+        "ft_net": 968,
+        "date": "20261204"
+      },
+      {
+        "stock_id": "8039",
+        "stock_name": "台虹",
+        "foreign_net": 753,
+        "trust_net": 72,
+        "ft_net": 825,
+        "date": "20261204"
+      },
+      {
+        "stock_id": "2548",
+        "stock_name": "華固",
+        "foreign_net": 619,
+        "trust_net": 179,
+        "ft_net": 798,
+        "date": "20261204"
+      },
+      {
+        "stock_id": "2889",
+        "stock_name": "國票金",
+        "foreign_net": 225,
+        "trust_net": 501,
+        "ft_net": 726,
+        "date": "20261204"
+      }
+    ],
+    "sell": [
+      {
+        "stock_id": "00992A",
+        "stock_name": "主動群益科技創新",
+        "foreign_net": -24430,
+        "trust_net": -795,
+        "ft_net": -25225,
+        "date": "20261204"
+      },
+      {
+        "stock_id": "2409",
+        "stock_name": "友達",
+        "foreign_net": -18344,
+        "trust_net": -120,
+        "ft_net": -18464,
+        "date": "20261204"
+      },
+      {
+        "stock_id": "3481",
+        "stock_name": "群創",
+        "foreign_net": -17242,
+        "trust_net": -115,
+        "ft_net": -17357,
+        "date": "20261204"
+      },
+      {
+        "stock_id": "2891",
+        "stock_name": "中信金",
+        "foreign_net": -9012,
+        "trust_net": -874,
+        "ft_net": -9886,
+        "date": "20261204"
+      },
+      {
+        "stock_id": "6770",
+        "stock_name": "力積電",
+        "foreign_net": -6798,
+        "trust_net": -1051,
+        "ft_net": -7849,
+        "date": "20261204"
+      },
+      {
+        "stock_id": "2330",
+        "stock_name": "台積電",
+        "foreign_net": -6848,
+        "trust_net": -337,
+        "ft_net": -7185,
+        "date": "20261204"
+      },
+      {
+        "stock_id": "2355",
+        "stock_name": "敬鵬",
+        "foreign_net": -6712,
+        "trust_net": -2,
+        "ft_net": -6714,
+        "date": "20261204"
+      },
+      {
+        "stock_id": "2303",
+        "stock_name": "聯電",
+        "foreign_net": -5435,
+        "trust_net": -357,
+        "ft_net": -5792,
+        "date": "20261204"
+      },
+      {
+        "stock_id": "6505",
+        "stock_name": "台塑化",
+        "foreign_net": -2087,
+        "trust_net": -2125,
+        "ft_net": -4212,
+        "date": "20261204"
+      },
+      {
+        "stock_id": "9904",
+        "stock_name": "寶成",
+        "foreign_net": -3922,
+        "trust_net": -2,
+        "ft_net": -3924,
+        "date": "20261204"
+      }
+    ],
+    "date": "20261204"
+  },
+  "insti_signal_date": "2026-12-04",
+  "market_insti": {
+    "date": "20261204",
+    "unit": "億元",
+    "trust_buy": 263.43,
+    "trust_sell": 189.38,
+    "trust_net": 74.05,
+    "foreign_buy": 3266.02,
+    "foreign_sell": 3678.21,
+    "foreign_net": -412.18
+  },
+  "watchlist_summary": [
+    {
+      "stock_id": "00981A",
+      "stock_name": "主動統一台股增長",
+      "entry_date": "2026-12-04",
+      "entry_price": 23.13,
+      "latest_price": 23.13,
+      "latest_pct": 0.0,
+      "latest_date": "2026-12-04",
+      "days_tracked": 1
+    },
+    {
+      "stock_id": "00403A",
+      "stock_name": "主動統一升級50",
+      "entry_date": "2026-12-04",
+      "entry_price": 8.43,
+      "latest_price": 8.43,
+      "latest_pct": 0.0,
+      "latest_date": "2026-12-04",
+      "days_tracked": 1
+    },
+    {
+      "stock_id": "00631L",
+      "stock_name": "元大台灣50正2",
+      "entry_date": "2026-12-04",
+      "entry_price": 27.38,
+      "latest_price": 27.38,
+      "latest_pct": 0.0,
+      "latest_date": "2026-12-04",
+      "days_tracked": 1
+    },
+    {
+      "stock_id": "00981A",
+      "stock_name": "主動統一台股增長",
+      "entry_date": "2026-12-03",
+      "entry_price": 24.15,
+      "latest_price": 23.13,
+      "latest_pct": -4.22,
+      "latest_date": "2026-12-04",
+      "days_tracked": 2
+    },
+    {
+      "stock_id": "00403A",
+      "stock_name": "主動統一升級50",
+      "entry_date": "2026-12-03",
+      "entry_price": 8.71,
+      "latest_price": 8.43,
+      "latest_pct": -3.21,
+      "latest_date": "2026-12-04",
+      "days_tracked": 2
+    },
+    {
+      "stock_id": "00631L",
+      "stock_name": "元大台灣50正2",
+      "entry_date": "2026-12-03",
+      "entry_price": 29.02,
+      "latest_price": 27.38,
+      "latest_pct": -5.65,
+      "latest_date": "2026-12-04",
+      "days_tracked": 2
+    },
+    {
+      "stock_id": "2882",
+      "stock_name": "國泰金",
+      "entry_date": "2026-12-03",
+      "entry_price": 100.5,
+      "latest_price": 96.6,
+      "latest_pct": -3.88,
+      "latest_date": "2026-12-04",
+      "days_tracked": 2
+    },
+    {
+      "stock_id": "00981A",
+      "stock_name": "主動統一台股增長",
+      "entry_date": "2026-12-02",
+      "entry_price": 22.9,
+      "latest_price": 23.13,
+      "latest_pct": 1.0,
+      "latest_date": "2026-12-04",
+      "days_tracked": 3
+    },
+    {
+      "stock_id": "00403A",
+      "stock_name": "主動統一升級50",
+      "entry_date": "2026-12-02",
+      "entry_price": 8.32,
+      "latest_price": 8.43,
+      "latest_pct": 1.32,
+      "latest_date": "2026-12-04",
+      "days_tracked": 3
+    },
+    {
+      "stock_id": "2603",
+      "stock_name": "長榮",
+      "entry_date": "2026-12-02",
+      "entry_price": 256.0,
+      "latest_price": 266.5,
+      "latest_pct": 4.1,
+      "latest_date": "2026-12-04",
+      "days_tracked": 3
+    },
+    {
+      "stock_id": "00403A",
+      "stock_name": "主動統一升級50",
+      "entry_date": "2026-11-30",
+      "entry_price": 8.51,
+      "latest_price": 8.43,
+      "latest_pct": -0.94,
+      "latest_date": "2026-12-04",
+      "days_tracked": 5
+    },
+    {
+      "stock_id": "0050",
+      "stock_name": "元大台灣50",
+      "entry_date": "2026-11-30",
+      "entry_price": 97.9,
+      "latest_price": 96.4,
+      "latest_pct": -1.53,
+      "latest_date": "2026-12-04",
+      "days_tracked": 5
+    },
+    {
+      "stock_id": "2882",
+      "stock_name": "國泰金",
+      "entry_date": "2026-11-30",
+      "entry_price": 101.5,
+      "latest_price": 96.6,
+      "latest_pct": -4.83,
+      "latest_date": "2026-12-04",
+      "days_tracked": 5
+    },
+    {
+      "stock_id": "2603",
+      "stock_name": "長榮",
+      "entry_date": "2026-11-30",
+      "entry_price": 251.5,
+      "latest_price": 266.5,
+      "latest_pct": 5.96,
+      "latest_date": "2026-12-04",
+      "days_tracked": 5
+    },
+    {
+      "stock_id": "00403A",
+      "stock_name": "主動統一升級50",
+      "entry_date": "2026-11-27",
+      "entry_price": 7.85,
+      "latest_price": 8.43,
+      "latest_pct": 7.39,
+      "latest_date": "2026-12-04",
+      "days_tracked": 8
+    },
+    {
+      "stock_id": "2882",
+      "stock_name": "國泰金",
+      "entry_date": "2026-11-27",
+      "entry_price": 102.0,
+      "latest_price": 96.6,
+      "latest_pct": -5.29,
+      "latest_date": "2026-12-04",
+      "days_tracked": 8
+    },
+    {
+      "stock_id": "2887",
+      "stock_name": "台新新光金",
+      "entry_date": "2026-11-27",
+      "entry_price": 34.7,
+      "latest_price": 33.45,
+      "latest_pct": -3.6,
+      "latest_date": "2026-12-04",
+      "days_tracked": 8
+    },
+    {
+      "stock_id": "00981A",
+      "stock_name": "主動統一台股增長",
+      "entry_date": "2026-11-26",
+      "entry_price": 21.89,
+      "latest_price": 23.13,
+      "latest_pct": 5.66,
+      "latest_date": "2026-12-04",
+      "days_tracked": 9
+    },
+    {
+      "stock_id": "00991A",
+      "stock_name": "主動復華未來50",
+      "entry_date": "2026-11-26",
+      "entry_price": 12.45,
+      "latest_price": 13.3,
+      "latest_pct": 6.83,
+      "latest_date": "2026-12-04",
+      "days_tracked": 9
+    },
+    {
+      "stock_id": "00403A",
+      "stock_name": "主動統一升級50",
+      "entry_date": "2026-11-26",
+      "entry_price": 7.92,
+      "latest_price": 8.43,
+      "latest_pct": 6.44,
+      "latest_date": "2026-12-04",
+      "days_tracked": 9
+    },
+    {
+      "stock_id": "00406A",
+      "stock_name": "主動中信台灣收益",
+      "entry_date": "2026-11-26",
+      "entry_price": 6.73,
+      "latest_price": 6.99,
+      "latest_pct": 3.86,
+      "latest_date": "2026-12-04",
+      "days_tracked": 9
+    },
+    {
+      "stock_id": "00405A",
+      "stock_name": "主動富邦台灣龍耀",
+      "entry_date": "2026-11-26",
+      "entry_price": 6.53,
+      "latest_price": 6.89,
+      "latest_pct": 5.51,
+      "latest_date": "2026-12-04",
+      "days_tracked": 9
+    },
+    {
+      "stock_id": "00981A",
+      "stock_name": "主動統一台股增長",
+      "entry_date": "2026-11-25",
+      "entry_price": 20.53,
+      "latest_price": 23.13,
+      "latest_pct": 12.66,
+      "latest_date": "2026-12-04",
+      "days_tracked": 10
+    },
+    {
+      "stock_id": "00403A",
+      "stock_name": "主動統一升級50",
+      "entry_date": "2026-11-25",
+      "entry_price": 7.48,
+      "latest_price": 8.43,
+      "latest_pct": 12.7,
+      "latest_date": "2026-12-04",
+      "days_tracked": 10
+    },
+    {
+      "stock_id": "00991A",
+      "stock_name": "主動復華未來50",
+      "entry_date": "2026-11-25",
+      "entry_price": 11.67,
+      "latest_price": 13.3,
+      "latest_pct": 13.97,
+      "latest_date": "2026-12-04",
+      "days_tracked": 10
+    },
+    {
+      "stock_id": "00405A",
+      "stock_name": "主動富邦台灣龍耀",
+      "entry_date": "2026-11-25",
+      "entry_price": 6.08,
+      "latest_price": 6.89,
+      "latest_pct": 13.32,
+      "latest_date": "2026-12-04",
+      "days_tracked": 10
+    }
+  ],
+  "ai_log": [
+    {
+      "run_date": "2026-12-05",
+      "ai_analysis_time": "2026-12-05 05:59",
+      "ai_analysis": [
+        {
+          "ticker": "00981A",
+          "name": "主動統一台股增長",
+          "verdict": "謹慎觀察",
+          "confidence": "中",
+          "reasons": [
+            "近期研究指出主動式ETF在本月跌幅近15%，抗跌表現不佳",
+            "大盤波動加劇，ETF追蹤指數受整體市場情緒影響較大"
+          ],
+          "warning": "若大盤持續下跌，淨值可能快速縮水",
+          "next_check": "下週一",
+          "data_quality": "有限",
+          "net_buy_lots": 133944,
+          "is_etf": true
+        },
+        {
+          "ticker": "00403A",
+          "name": "主動統一升級50  ",
+          "verdict": "謹慎觀察",
+          "confidence": "中",
+          "reasons": [
+            "近期新聞指出主動式ETF在本月跌幅近15%，顯示市場波動較大",
+            "該ETF追蹤的指數受大盤走勢影響，若大盤回穩或政策面有正面訊號，可能受惠"
+          ],
+          "warning": "市場波動可能導致淨值快速下跌",
+          "next_check": "本月月底",
+          "data_quality": "有限",
+          "net_buy_lots": 65833,
+          "is_etf": true
+        },
+        {
+          "ticker": "00631L",
+          "name": "元大台灣50正2",
+          "verdict": "謹慎觀察",
+          "confidence": "中",
+          "reasons": [
+            "台灣50指數受惠科技股營收強勁，華邦電營收突破300億年增200%顯示產業動能上升",
+            "大盤近期波動，ETF波動率較高，需觀察整體市場情緒與殖利率變化"
+          ],
+          "warning": "若大盤持續下跌，ETF淨值可能快速回落",
+          "next_check": "下週一",
+          "data_quality": "有限",
+          "net_buy_lots": 46136,
+          "is_etf": true
+        }
+      ],
+      "news_trend": {
+        "summary": "近期新聞聚焦美國晶片投資與地緣政治、AI 安全與量子防護、以及美國消費者信心與通膨預期三大主線。美國政府與企業持續推動台積電在亞利桑那擴廠，總投資額近 2650 億美元，顯示半導體供應鏈回流與美國晶片自給政策加速，同時川普出席相關儀式提升政治支持，提升市場對美國高科技資本支出的風險偏好。AI 相關安全議題升溫，量子密碼防護與後量子加密需求被呼籲立即部署，顯示資安成本上升與相關供應鏈投資機會。美國12月消費者信心創十個月新高，通膨預期降溫但仍有利率上升預期，短期內可能支撐美元指數與全球資金流向風險資產，台股受美股波動及半導體相關消息影響呈現震盪。",
+        "themes": [
+          "半導體供應鏈回流",
+          "AI 資安與量子防護",
+          "美國消費信心與利率預期"
+        ],
+        "headline_count": 86,
+        "source_count": 8,
+        "time": "2026-12-05 05:59"
+      }
+    }
+  ]
+}
