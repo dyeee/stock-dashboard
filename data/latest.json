@@ -68,15 +68,16 @@
     }
   ],
   "news_trend": {
-    "summary": "近期新聞聚焦美國晶片投資與地緣政治、AI 安全與量子防護、以及美國消費者信心與通膨預期三大主線。美國政府與企業持續推動台積電在亞利桑那擴廠，總投資額近 2650 億美元，顯示半導體供應鏈回流與美國晶片自給政策加速，同時川普出席相關儀式提升政治支持，提升市場對美國高科技資本支出的風險偏好。AI 相關安全議題升溫，量子密碼防護與後量子加密需求被呼籲立即部署，顯示資安成本上升與相關供應鏈投資機會。美國12月消費者信心創十個月新高，通膨預期降溫但仍有利率上升預期，短期內可能支撐美元指數與全球資金流向風險資產，台股受美股波動及半導體相關消息影響呈現震盪。",
+    "summary": "近期新聞聚焦於美國升息與美元走強對資金流向的影響、AI與先進半導體供應鏈的地緣政治風險，以及資本支出與產業升級的雙重動能。美聯儲升息預期與美元指數上揚抑制新興市場資金，導致台股資金面偏向防禦性與高殖利率標的；同時，輝達與黃仁勳的聽證會風波、對台AI伺服器與晶圓產能的審查，加劇美中科技戰與出口管制的不確定性，短期內可能壓制相關股價波動。另一方面，SpaceX 衛星資料中心、AI 生成式應用與資安升級等創新投資持續推動資本支出，提升高成長產業的市場情緒，預期將在台股形成AI與高科技板塊的相對強勢。",
     "themes": [
-      "半導體供應鏈回流",
-      "AI 資安與量子防護",
-      "美國消費信心與利率預期"
+      "升息與美元走強",
+      "美中科技戰",
+      "AI資本支出",
+      "半導體供應鏈風險"
     ],
-    "headline_count": 86,
+    "headline_count": 91,
     "source_count": 8,
-    "time": "2026-12-05 05:59"
+    "time": "2026-12-06 05:52"
   },
   "ai_analysis": [
     {
@@ -313,7 +314,7 @@
       "latest_price": 23.13,
       "latest_pct": 0.0,
       "latest_date": "2026-12-04",
-      "days_tracked": 1
+      "days_tracked": 2
     },
     {
       "stock_id": "00403A",
@@ -323,7 +324,7 @@
       "latest_price": 8.43,
       "latest_pct": 0.0,
       "latest_date": "2026-12-04",
-      "days_tracked": 1
+      "days_tracked": 2
     },
     {
       "stock_id": "00631L",
@@ -333,7 +334,7 @@
       "latest_price": 27.38,
       "latest_pct": 0.0,
       "latest_date": "2026-12-04",
-      "days_tracked": 1
+      "days_tracked": 2
     },
     {
       "stock_id": "00981A",
@@ -343,7 +344,7 @@
       "latest_price": 23.13,
       "latest_pct": -4.22,
       "latest_date": "2026-12-04",
-      "days_tracked": 2
+      "days_tracked": 3
     },
     {
       "stock_id": "00403A",
@@ -353,7 +354,7 @@
       "latest_price": 8.43,
       "latest_pct": -3.21,
       "latest_date": "2026-12-04",
-      "days_tracked": 2
+      "days_tracked": 3
     },
     {
       "stock_id": "00631L",
@@ -363,7 +364,7 @@
       "latest_price": 27.38,
       "latest_pct": -5.65,
       "latest_date": "2026-12-04",
-      "days_tracked": 2
+      "days_tracked": 3
     },
     {
       "stock_id": "2882",
@@ -373,7 +374,7 @@
       "latest_price": 96.6,
       "latest_pct": -3.88,
       "latest_date": "2026-12-04",
-      "days_tracked": 2
+      "days_tracked": 3
     },
     {
       "stock_id": "00981A",
@@ -383,7 +384,7 @@
       "latest_price": 23.13,
       "latest_pct": 1.0,
       "latest_date": "2026-12-04",
-      "days_tracked": 3
+      "days_tracked": 4
     },
     {
       "stock_id": "00403A",
@@ -393,7 +394,7 @@
       "latest_price": 8.43,
       "latest_pct": 1.32,
       "latest_date": "2026-12-04",
-      "days_tracked": 3
+      "days_tracked": 4
     },
     {
       "stock_id": "2603",
@@ -403,7 +404,7 @@
       "latest_price": 266.5,
       "latest_pct": 4.1,
       "latest_date": "2026-12-04",
-      "days_tracked": 3
+      "days_tracked": 4
     },
     {
       "stock_id": "00403A",
@@ -413,7 +414,7 @@
       "latest_price": 8.43,
       "latest_pct": -0.94,
       "latest_date": "2026-12-04",
-      "days_tracked": 5
+      "days_tracked": 6
     },
     {
       "stock_id": "0050",
@@ -423,7 +424,7 @@
       "latest_price": 96.4,
       "latest_pct": -1.53,
       "latest_date": "2026-12-04",
-      "days_tracked": 5
+      "days_tracked": 6
     },
     {
       "stock_id": "2882",
@@ -433,7 +434,7 @@
       "latest_price": 96.6,
       "latest_pct": -4.83,
       "latest_date": "2026-12-04",
-      "days_tracked": 5
+      "days_tracked": 6
     },
     {
       "stock_id": "2603",
@@ -443,7 +444,7 @@
       "latest_price": 266.5,
       "latest_pct": 5.96,
       "latest_date": "2026-12-04",
-      "days_tracked": 5
+      "days_tracked": 6
     },
     {
       "stock_id": "00403A",
@@ -453,7 +454,7 @@
       "latest_price": 8.43,
       "latest_pct": 7.39,
       "latest_date": "2026-12-04",
-      "days_tracked": 8
+      "days_tracked": 9
     },
     {
       "stock_id": "2882",
@@ -463,7 +464,7 @@
       "latest_price": 96.6,
       "latest_pct": -5.29,
       "latest_date": "2026-12-04",
-      "days_tracked": 8
+      "days_tracked": 9
     },
     {
       "stock_id": "2887",
@@ -473,7 +474,7 @@
       "latest_price": 33.45,
       "latest_pct": -3.6,
       "latest_date": "2026-12-04",
-      "days_tracked": 8
+      "days_tracked": 9
     },
     {
       "stock_id": "00981A",
@@ -483,7 +484,7 @@
       "latest_price": 23.13,
       "latest_pct": 5.66,
       "latest_date": "2026-12-04",
-      "days_tracked": 9
+      "days_tracked": 10
     },
     {
       "stock_id": "00991A",
@@ -493,7 +494,7 @@
       "latest_price": 13.3,
       "latest_pct": 6.83,
       "latest_date": "2026-12-04",
-      "days_tracked": 9
+      "days_tracked": 10
     },
     {
       "stock_id": "00403A",
@@ -503,7 +504,7 @@
       "latest_price": 8.43,
       "latest_pct": 6.44,
       "latest_date": "2026-12-04",
-      "days_tracked": 9
+      "days_tracked": 10
     },
     {
       "stock_id": "00406A",
@@ -513,7 +514,7 @@
       "latest_price": 6.99,
       "latest_pct": 3.86,
       "latest_date": "2026-12-04",
-      "days_tracked": 9
+      "days_tracked": 10
     },
     {
       "stock_id": "00405A",
@@ -522,46 +523,6 @@
       "entry_price": 6.53,
       "latest_price": 6.89,
       "latest_pct": 5.51,
-      "latest_date": "2026-12-04",
-      "days_tracked": 9
-    },
-    {
-      "stock_id": "00981A",
-      "stock_name": "主動統一台股增長",
-      "entry_date": "2026-11-25",
-      "entry_price": 20.53,
-      "latest_price": 23.13,
-      "latest_pct": 12.66,
-      "latest_date": "2026-12-04",
-      "days_tracked": 10
-    },
-    {
-      "stock_id": "00403A",
-      "stock_name": "主動統一升級50",
-      "entry_date": "2026-11-25",
-      "entry_price": 7.48,
-      "latest_price": 8.43,
-      "latest_pct": 12.7,
-      "latest_date": "2026-12-04",
-      "days_tracked": 10
-    },
-    {
-      "stock_id": "00991A",
-      "stock_name": "主動復華未來50",
-      "entry_date": "2026-11-25",
-      "entry_price": 11.67,
-      "latest_price": 13.3,
-      "latest_pct": 13.97,
-      "latest_date": "2026-12-04",
-      "days_tracked": 10
-    },
-    {
-      "stock_id": "00405A",
-      "stock_name": "主動富邦台灣龍耀",
-      "entry_date": "2026-11-25",
-      "entry_price": 6.08,
-      "latest_price": 6.89,
-      "latest_pct": 13.32,
       "latest_date": "2026-12-04",
       "days_tracked": 10
     }
