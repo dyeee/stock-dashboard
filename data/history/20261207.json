@@ -1,0 +1,427 @@
+{
+  "mode": "intersection_top10_per_day",
+  "generated_at_utc": "2026-12-08 03:34:17",
+  "timezone": "Asia/Taipei",
+  "params": {
+    "days": 2,
+    "top_n": 10
+  },
+  "trading_dates": [
+    "2026-12-07",
+    "2026-12-04"
+  ],
+  "count_intersection": 1,
+  "stocks": [
+    {
+      "stock_id": "00712",
+      "stock_name": "復華富時不動產  ",
+      "total_net_buy": 12393,
+      "avg_net_buy": 6196.5,
+      "per_day": {
+        "day1": {
+          "date": "2026-12-07",
+          "rank": 3,
+          "net_buy_lots": 7122
+        },
+        "day2": {
+          "date": "2026-12-04",
+          "rank": 9,
+          "net_buy_lots": 5271
+        }
+      }
+    }
+  ],
+  "news_trend": {
+    "summary": "近期新聞聚焦三大主線：一是美國政策與地緣風險升溫，聯準會升息預期與美國對華半導體管制加碼，導致資金偏好風險資產下降，美元指數上揚；二是AI與先進製程產業熱度持續，輝達會計醜聞與法務爭議衝擊市場情緒，同時台灣半導體與AI相關股因資本支出與供應鏈布局仍受資金青睞；三是中國宏觀政策收緊，財政擴張受限與人民銀行可能降準降息的混合訊號，使外資在台股呈現補貨與波段操作，台指在震盪中仍維持高波動。整體而言，市場在高波動與資金輪動下，對科技股與AI相關產業保持關注，但同時受美中政治與貨幣政策不確定性牽制。",
+    "themes": [
+      "美中科技戰",
+      "AI資本支出",
+      "聯準會升息預期"
+    ],
+    "headline_count": 90,
+    "source_count": 8,
+    "time": "2026-12-08 11:29"
+  },
+  "ai_analysis": [
+    {
+      "ticker": "00712",
+      "name": "復華富時不動產",
+      "verdict": "謹慎觀察",
+      "confidence": "中",
+      "reasons": [
+        "追蹤指數近期缺乏明顯上升動能，市場對不動產ETF需求平穩",
+        "大盤環境波動，房地產相關資產受利率變動影響較大"
+      ],
+      "warning": "利率上升可能壓低不動產資產價格",
+      "next_check": "本月末",
+      "data_quality": "有限",
+      "net_buy_lots": 12393,
+      "is_etf": true
+    }
+  ],
+  "ai_analysis_time": "2026-12-08 11:29",
+  "insti_signal": {
+    "buy": [
+      {
+        "stock_id": "2355",
+        "stock_name": "敬鵬",
+        "foreign_net": 8853,
+        "trust_net": 58,
+        "ft_net": 8911,
+        "date": "20261207"
+      },
+      {
+        "stock_id": "2412",
+        "stock_name": "中華電",
+        "foreign_net": 3229,
+        "trust_net": 1586,
+        "ft_net": 4815,
+        "date": "20261207"
+      },
+      {
+        "stock_id": "6213",
+        "stock_name": "聯茂",
+        "foreign_net": 2218,
+        "trust_net": 2251,
+        "ft_net": 4469,
+        "date": "20261207"
+      },
+      {
+        "stock_id": "00984D",
+        "stock_name": "主動聯博全球非投",
+        "foreign_net": 4200,
+        "trust_net": 48,
+        "ft_net": 4248,
+        "date": "20261207"
+      },
+      {
+        "stock_id": "4904",
+        "stock_name": "遠傳",
+        "foreign_net": 1575,
+        "trust_net": 1332,
+        "ft_net": 2907,
+        "date": "20261207"
+      },
+      {
+        "stock_id": "00953B",
+        "stock_name": "群益優選非投等債",
+        "foreign_net": 1320,
+        "trust_net": 1409,
+        "ft_net": 2729,
+        "date": "20261207"
+      },
+      {
+        "stock_id": "2618",
+        "stock_name": "長榮航",
+        "foreign_net": 1501,
+        "trust_net": 835,
+        "ft_net": 2336,
+        "date": "20261207"
+      },
+      {
+        "stock_id": "3231",
+        "stock_name": "緯創",
+        "foreign_net": 1498,
+        "trust_net": 567,
+        "ft_net": 2065,
+        "date": "20261207"
+      },
+      {
+        "stock_id": "6505",
+        "stock_name": "台塑化",
+        "foreign_net": 1931,
+        "trust_net": 32,
+        "ft_net": 1963,
+        "date": "20261207"
+      },
+      {
+        "stock_id": "3045",
+        "stock_name": "台灣大",
+        "foreign_net": 806,
+        "trust_net": 836,
+        "ft_net": 1642,
+        "date": "20261207"
+      }
+    ],
+    "sell": [
+      {
+        "stock_id": "00981A",
+        "stock_name": "主動統一台股增長",
+        "foreign_net": -71995,
+        "trust_net": -1592,
+        "ft_net": -73587,
+        "date": "20261207"
+      },
+      {
+        "stock_id": "00992A",
+        "stock_name": "主動群益科技創新",
+        "foreign_net": -26901,
+        "trust_net": -1250,
+        "ft_net": -28151,
+        "date": "20261207"
+      },
+      {
+        "stock_id": "2324",
+        "stock_name": "仁寶",
+        "foreign_net": -7117,
+        "trust_net": -6,
+        "ft_net": -7123,
+        "date": "20261207"
+      },
+      {
+        "stock_id": "2330",
+        "stock_name": "台積電",
+        "foreign_net": -3972,
+        "trust_net": -3044,
+        "ft_net": -7016,
+        "date": "20261207"
+      },
+      {
+        "stock_id": "2884",
+        "stock_name": "玉山金",
+        "foreign_net": -5831,
+        "trust_net": -704,
+        "ft_net": -6535,
+        "date": "20261207"
+      },
+      {
+        "stock_id": "00980A",
+        "stock_name": "主動野村臺灣優選",
+        "foreign_net": -1311,
+        "trust_net": -4390,
+        "ft_net": -5701,
+        "date": "20261207"
+      },
+      {
+        "stock_id": "00982A",
+        "stock_name": "主動群益台灣強棒",
+        "foreign_net": -2801,
+        "trust_net": -1574,
+        "ft_net": -4375,
+        "date": "20261207"
+      },
+      {
+        "stock_id": "1605",
+        "stock_name": "華新",
+        "foreign_net": -4014,
+        "trust_net": -94,
+        "ft_net": -4108,
+        "date": "20261207"
+      },
+      {
+        "stock_id": "5871",
+        "stock_name": "中租-KY",
+        "foreign_net": -3656,
+        "trust_net": -144,
+        "ft_net": -3800,
+        "date": "20261207"
+      },
+      {
+        "stock_id": "2323",
+        "stock_name": "中環",
+        "foreign_net": -3383,
+        "trust_net": -124,
+        "ft_net": -3507,
+        "date": "20261207"
+      }
+    ],
+    "date": "20261207"
+  },
+  "insti_signal_date": "2026-12-07",
+  "market_insti": {
+    "date": "20261207",
+    "unit": "億元",
+    "trust_buy": 127.28,
+    "trust_sell": 194.53,
+    "trust_net": -67.25,
+    "foreign_buy": 2752.6,
+    "foreign_sell": 2859.67,
+    "foreign_net": -107.07
+  },
+  "watchlist_summary": [
+    {
+      "stock_id": "00712",
+      "stock_name": "復華富時不動產",
+      "entry_date": "2026-12-07",
+      "entry_price": 6.58,
+      "latest_price": 6.58,
+      "latest_pct": 0.0,
+      "latest_date": "2026-12-07",
+      "days_tracked": 1
+    },
+    {
+      "stock_id": "00981A",
+      "stock_name": "主動統一台股增長",
+      "entry_date": "2026-12-04",
+      "entry_price": 23.13,
+      "latest_price": 21.39,
+      "latest_pct": -7.52,
+      "latest_date": "2026-12-07",
+      "days_tracked": 4
+    },
+    {
+      "stock_id": "00403A",
+      "stock_name": "主動統一升級50",
+      "entry_date": "2026-12-04",
+      "entry_price": 8.43,
+      "latest_price": 7.91,
+      "latest_pct": -6.17,
+      "latest_date": "2026-12-07",
+      "days_tracked": 4
+    },
+    {
+      "stock_id": "00631L",
+      "stock_name": "元大台灣50正2",
+      "entry_date": "2026-12-04",
+      "entry_price": 27.38,
+      "latest_price": 24.7,
+      "latest_pct": -9.79,
+      "latest_date": "2026-12-07",
+      "days_tracked": 4
+    },
+    {
+      "stock_id": "00981A",
+      "stock_name": "主動統一台股增長",
+      "entry_date": "2026-12-03",
+      "entry_price": 24.15,
+      "latest_price": 21.39,
+      "latest_pct": -11.43,
+      "latest_date": "2026-12-07",
+      "days_tracked": 5
+    },
+    {
+      "stock_id": "00403A",
+      "stock_name": "主動統一升級50",
+      "entry_date": "2026-12-03",
+      "entry_price": 8.71,
+      "latest_price": 7.91,
+      "latest_pct": -9.18,
+      "latest_date": "2026-12-07",
+      "days_tracked": 5
+    },
+    {
+      "stock_id": "00631L",
+      "stock_name": "元大台灣50正2",
+      "entry_date": "2026-12-03",
+      "entry_price": 29.02,
+      "latest_price": 24.7,
+      "latest_pct": -14.89,
+      "latest_date": "2026-12-07",
+      "days_tracked": 5
+    },
+    {
+      "stock_id": "2882",
+      "stock_name": "國泰金",
+      "entry_date": "2026-12-03",
+      "entry_price": 100.5,
+      "latest_price": 95.2,
+      "latest_pct": -5.27,
+      "latest_date": "2026-12-07",
+      "days_tracked": 5
+    },
+    {
+      "stock_id": "00981A",
+      "stock_name": "主動統一台股增長",
+      "entry_date": "2026-12-02",
+      "entry_price": 22.9,
+      "latest_price": 21.38,
+      "latest_pct": -6.64,
+      "latest_date": "2026-12-07",
+      "days_tracked": 6
+    },
+    {
+      "stock_id": "00403A",
+      "stock_name": "主動統一升級50",
+      "entry_date": "2026-12-02",
+      "entry_price": 8.32,
+      "latest_price": 7.9,
+      "latest_pct": -5.05,
+      "latest_date": "2026-12-07",
+      "days_tracked": 6
+    },
+    {
+      "stock_id": "2603",
+      "stock_name": "長榮",
+      "entry_date": "2026-12-02",
+      "entry_price": 256.0,
+      "latest_price": 258.0,
+      "latest_pct": 0.78,
+      "latest_date": "2026-12-07",
+      "days_tracked": 6
+    },
+    {
+      "stock_id": "00403A",
+      "stock_name": "主動統一升級50",
+      "entry_date": "2026-11-30",
+      "entry_price": 8.51,
+      "latest_price": 7.9,
+      "latest_pct": -7.17,
+      "latest_date": "2026-12-07",
+      "days_tracked": 8
+    },
+    {
+      "stock_id": "0050",
+      "stock_name": "元大台灣50",
+      "entry_date": "2026-11-30",
+      "entry_price": 97.9,
+      "latest_price": 91.35,
+      "latest_pct": -6.69,
+      "latest_date": "2026-12-07",
+      "days_tracked": 8
+    },
+    {
+      "stock_id": "2882",
+      "stock_name": "國泰金",
+      "entry_date": "2026-11-30",
+      "entry_price": 101.5,
+      "latest_price": 95.2,
+      "latest_pct": -6.21,
+      "latest_date": "2026-12-07",
+      "days_tracked": 8
+    },
+    {
+      "stock_id": "2603",
+      "stock_name": "長榮",
+      "entry_date": "2026-11-30",
+      "entry_price": 251.5,
+      "latest_price": 258.0,
+      "latest_pct": 2.58,
+      "latest_date": "2026-12-07",
+      "days_tracked": 8
+    }
+  ],
+  "ai_log": [
+    {
+      "run_date": "2026-12-08",
+      "ai_analysis_time": "2026-12-08 11:29",
+      "ai_analysis": [
+        {
+          "ticker": "00712",
+          "name": "復華富時不動產",
+          "verdict": "謹慎觀察",
+          "confidence": "中",
+          "reasons": [
+            "追蹤指數近期缺乏明顯上升動能，市場對不動產ETF需求平穩",
+            "大盤環境波動，房地產相關資產受利率變動影響較大"
+          ],
+          "warning": "利率上升可能壓低不動產資產價格",
+          "next_check": "本月末",
+          "data_quality": "有限",
+          "net_buy_lots": 12393,
+          "is_etf": true
+        }
+      ],
+      "news_trend": {
+        "summary": "近期新聞聚焦三大主線：一是美國政策與地緣風險升溫，聯準會升息預期與美國對華半導體管制加碼，導致資金偏好風險資產下降，美元指數上揚；二是AI與先進製程產業熱度持續，輝達會計醜聞與法務爭議衝擊市場情緒，同時台灣半導體與AI相關股因資本支出與供應鏈布局仍受資金青睞；三是中國宏觀政策收緊，財政擴張受限與人民銀行可能降準降息的混合訊號，使外資在台股呈現補貨與波段操作，台指在震盪中仍維持高波動。整體而言，市場在高波動與資金輪動下，對科技股與AI相關產業保持關注，但同時受美中政治與貨幣政策不確定性牽制。",
+        "themes": [
+          "美中科技戰",
+          "AI資本支出",
+          "聯準會升息預期"
+        ],
+        "headline_count": 90,
+        "source_count": 8,
+        "time": "2026-12-08 11:29"
+      }
+    }
+  ]
+}
