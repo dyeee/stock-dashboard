@@ -1,0 +1,505 @@
+{
+  "mode": "intersection_top10_per_day",
+  "generated_at_utc": "2026-12-10 05:05:03",
+  "timezone": "Asia/Taipei",
+  "params": {
+    "days": 2,
+    "top_n": 10
+  },
+  "trading_dates": [
+    "2026-12-09",
+    "2026-12-08"
+  ],
+  "count_intersection": 2,
+  "stocks": [
+    {
+      "stock_id": "2412",
+      "stock_name": "中華電          ",
+      "total_net_buy": 11549,
+      "avg_net_buy": 5774.5,
+      "per_day": {
+        "day1": {
+          "date": "2026-12-09",
+          "rank": 6,
+          "net_buy_lots": 3290
+        },
+        "day2": {
+          "date": "2026-12-08",
+          "rank": 4,
+          "net_buy_lots": 8259
+        }
+      }
+    },
+    {
+      "stock_id": "009816",
+      "stock_name": "凱基台灣TOP50   ",
+      "total_net_buy": 9129,
+      "avg_net_buy": 4564.5,
+      "per_day": {
+        "day1": {
+          "date": "2026-12-09",
+          "rank": 10,
+          "net_buy_lots": 2628
+        },
+        "day2": {
+          "date": "2026-12-08",
+          "rank": 8,
+          "net_buy_lots": 6501
+        }
+      }
+    }
+  ],
+  "news_trend": {
+    "summary": "近期新聞聚焦於美聯儲升息與資金成本上升、AI 相關資本支出與供應鏈風險，以及台積電海外佈局與地緣政治衝突。美聯儲加碼升息使美元指數走強、全球債券殖利率上揚，抑制風險偏好，導致台股在升息訊息與輝達財報風波下波動；同時 AI 伺服器與晶片需求持續高漲，資本支出激增，促使半導體與相關供應鏈股價波動，投資者關注資本支出回報與出口管制風險。台積電在美國設廠與缺電議題引發政治爭論，顯示地緣政治風險仍是市場關注焦點，短期內可能影響外資持股與台股資金流向。",
+    "themes": [
+      "升息與資金成本",
+      "AI 資本支出",
+      "台積電海外佈局"
+    ],
+    "headline_count": 89,
+    "source_count": 8,
+    "time": "2026-12-10 13:00"
+  },
+  "ai_analysis": [
+    {
+      "ticker": "2412",
+      "name": "中華電",
+      "verdict": "謹慎觀察",
+      "confidence": "中",
+      "reasons": [
+        "2026-11月營收持平，缺乏成長動能",
+        "電信業務穩定且高股息吸引長線投資者"
+      ],
+      "warning": "營收成長停滯可能影響未來獲利",
+      "next_check": "下月財報",
+      "data_quality": "有限",
+      "net_buy_lots": 11549,
+      "is_etf": false
+    },
+    {
+      "ticker": "009816",
+      "name": "凱基台灣TOP50",
+      "verdict": "謹慎觀察",
+      "confidence": "中",
+      "reasons": [
+        "追蹤台灣TOP50指數，受大盤走勢影響，近期台股波動較大",
+        "缺乏具體營收或新聞資訊，無法確認短期動能"
+      ],
+      "warning": null,
+      "next_check": "一週後",
+      "data_quality": "有限",
+      "net_buy_lots": 9129,
+      "is_etf": true
+    }
+  ],
+  "ai_analysis_time": "2026-12-10 13:00",
+  "insti_signal": {
+    "buy": [
+      {
+        "stock_id": "1303",
+        "stock_name": "南亞",
+        "foreign_net": 4809,
+        "trust_net": 1106,
+        "ft_net": 5915,
+        "date": "20261209"
+      },
+      {
+        "stock_id": "2886",
+        "stock_name": "兆豐金",
+        "foreign_net": 3185,
+        "trust_net": 661,
+        "ft_net": 3846,
+        "date": "20261209"
+      },
+      {
+        "stock_id": "2412",
+        "stock_name": "中華電",
+        "foreign_net": 3290,
+        "trust_net": 89,
+        "ft_net": 3379,
+        "date": "20261209"
+      },
+      {
+        "stock_id": "9904",
+        "stock_name": "寶成",
+        "foreign_net": 2150,
+        "trust_net": 8,
+        "ft_net": 2158,
+        "date": "20261209"
+      },
+      {
+        "stock_id": "2317",
+        "stock_name": "鴻海",
+        "foreign_net": 1605,
+        "trust_net": 50,
+        "ft_net": 1655,
+        "date": "20261209"
+      },
+      {
+        "stock_id": "2884",
+        "stock_name": "玉山金",
+        "foreign_net": 1038,
+        "trust_net": 615,
+        "ft_net": 1653,
+        "date": "20261209"
+      },
+      {
+        "stock_id": "3045",
+        "stock_name": "台灣大",
+        "foreign_net": 1546,
+        "trust_net": 16,
+        "ft_net": 1562,
+        "date": "20261209"
+      },
+      {
+        "stock_id": "2603",
+        "stock_name": "長榮",
+        "foreign_net": 820,
+        "trust_net": 539,
+        "ft_net": 1359,
+        "date": "20261209"
+      },
+      {
+        "stock_id": "3706",
+        "stock_name": "神達",
+        "foreign_net": 1069,
+        "trust_net": 15,
+        "ft_net": 1084,
+        "date": "20261209"
+      },
+      {
+        "stock_id": "2609",
+        "stock_name": "陽明",
+        "foreign_net": 964,
+        "trust_net": 9,
+        "ft_net": 973,
+        "date": "20261209"
+      }
+    ],
+    "sell": [
+      {
+        "stock_id": "00631L",
+        "stock_name": "元大台灣50正2",
+        "foreign_net": -19753,
+        "trust_net": -100,
+        "ft_net": -19853,
+        "date": "20261209"
+      },
+      {
+        "stock_id": "3481",
+        "stock_name": "群創",
+        "foreign_net": -15037,
+        "trust_net": -9,
+        "ft_net": -15046,
+        "date": "20261209"
+      },
+      {
+        "stock_id": "2303",
+        "stock_name": "聯電",
+        "foreign_net": -11931,
+        "trust_net": -365,
+        "ft_net": -12296,
+        "date": "20261209"
+      },
+      {
+        "stock_id": "2409",
+        "stock_name": "友達",
+        "foreign_net": -11658,
+        "trust_net": -12,
+        "ft_net": -11670,
+        "date": "20261209"
+      },
+      {
+        "stock_id": "1802",
+        "stock_name": "台玻",
+        "foreign_net": -8581,
+        "trust_net": -17,
+        "ft_net": -8598,
+        "date": "20261209"
+      },
+      {
+        "stock_id": "6770",
+        "stock_name": "力積電",
+        "foreign_net": -6351,
+        "trust_net": -1420,
+        "ft_net": -7771,
+        "date": "20261209"
+      },
+      {
+        "stock_id": "3231",
+        "stock_name": "緯創",
+        "foreign_net": -6441,
+        "trust_net": -20,
+        "ft_net": -6461,
+        "date": "20261209"
+      },
+      {
+        "stock_id": "2408",
+        "stock_name": "南亞科",
+        "foreign_net": -1689,
+        "trust_net": -2437,
+        "ft_net": -4126,
+        "date": "20261209"
+      },
+      {
+        "stock_id": "1101",
+        "stock_name": "台泥",
+        "foreign_net": -3541,
+        "trust_net": -5,
+        "ft_net": -3546,
+        "date": "20261209"
+      },
+      {
+        "stock_id": "00992A",
+        "stock_name": "主動群益科技創新",
+        "foreign_net": -2043,
+        "trust_net": -1250,
+        "ft_net": -3293,
+        "date": "20261209"
+      }
+    ],
+    "date": "20261209"
+  },
+  "insti_signal_date": "2026-12-09",
+  "market_insti": {
+    "date": "20261209",
+    "unit": "億元",
+    "trust_buy": 163.84,
+    "trust_sell": 142.34,
+    "trust_net": 21.49,
+    "foreign_buy": 2351.36,
+    "foreign_sell": 2708.66,
+    "foreign_net": -357.31
+  },
+  "watchlist_summary": [
+    {
+      "stock_id": "2412",
+      "stock_name": "中華電",
+      "entry_date": "2026-12-09",
+      "entry_price": 168.5,
+      "latest_price": 168.5,
+      "latest_pct": 0.0,
+      "latest_date": "2026-12-09",
+      "days_tracked": 1
+    },
+    {
+      "stock_id": "009816",
+      "stock_name": "凱基台灣TOP50",
+      "entry_date": "2026-12-09",
+      "entry_price": 13.53,
+      "latest_price": 13.53,
+      "latest_pct": 0.0,
+      "latest_date": "2026-12-09",
+      "days_tracked": 1
+    },
+    {
+      "stock_id": "0052",
+      "stock_name": "富邦科技",
+      "entry_date": "2026-12-08",
+      "entry_price": 53.0,
+      "latest_price": 53.2,
+      "latest_pct": 0.38,
+      "latest_date": "2026-12-09",
+      "days_tracked": 2
+    },
+    {
+      "stock_id": "00712",
+      "stock_name": "復華富時不動產",
+      "entry_date": "2026-12-07",
+      "entry_price": 6.58,
+      "latest_price": 6.61,
+      "latest_pct": 0.46,
+      "latest_date": "2026-12-09",
+      "days_tracked": 3
+    },
+    {
+      "stock_id": "00981A",
+      "stock_name": "主動統一台股增長",
+      "entry_date": "2026-12-04",
+      "entry_price": 23.13,
+      "latest_price": 21.72,
+      "latest_pct": -6.1,
+      "latest_date": "2026-12-09",
+      "days_tracked": 6
+    },
+    {
+      "stock_id": "00403A",
+      "stock_name": "主動統一升級50",
+      "entry_date": "2026-12-04",
+      "entry_price": 8.43,
+      "latest_price": 8.0,
+      "latest_pct": -5.1,
+      "latest_date": "2026-12-09",
+      "days_tracked": 6
+    },
+    {
+      "stock_id": "00631L",
+      "stock_name": "元大台灣50正2",
+      "entry_date": "2026-12-04",
+      "entry_price": 27.38,
+      "latest_price": 24.89,
+      "latest_pct": -9.09,
+      "latest_date": "2026-12-09",
+      "days_tracked": 6
+    },
+    {
+      "stock_id": "00981A",
+      "stock_name": "主動統一台股增長",
+      "entry_date": "2026-12-03",
+      "entry_price": 24.15,
+      "latest_price": 21.72,
+      "latest_pct": -10.06,
+      "latest_date": "2026-12-09",
+      "days_tracked": 7
+    },
+    {
+      "stock_id": "00403A",
+      "stock_name": "主動統一升級50",
+      "entry_date": "2026-12-03",
+      "entry_price": 8.71,
+      "latest_price": 8.0,
+      "latest_pct": -8.15,
+      "latest_date": "2026-12-09",
+      "days_tracked": 7
+    },
+    {
+      "stock_id": "00631L",
+      "stock_name": "元大台灣50正2",
+      "entry_date": "2026-12-03",
+      "entry_price": 29.02,
+      "latest_price": 24.89,
+      "latest_pct": -14.23,
+      "latest_date": "2026-12-09",
+      "days_tracked": 7
+    },
+    {
+      "stock_id": "2882",
+      "stock_name": "國泰金",
+      "entry_date": "2026-12-03",
+      "entry_price": 100.5,
+      "latest_price": 96.7,
+      "latest_pct": -3.78,
+      "latest_date": "2026-12-09",
+      "days_tracked": 7
+    },
+    {
+      "stock_id": "00981A",
+      "stock_name": "主動統一台股增長",
+      "entry_date": "2026-12-02",
+      "entry_price": 22.9,
+      "latest_price": 21.72,
+      "latest_pct": -5.15,
+      "latest_date": "2026-12-09",
+      "days_tracked": 8
+    },
+    {
+      "stock_id": "00403A",
+      "stock_name": "主動統一升級50",
+      "entry_date": "2026-12-02",
+      "entry_price": 8.32,
+      "latest_price": 8.0,
+      "latest_pct": -3.85,
+      "latest_date": "2026-12-09",
+      "days_tracked": 8
+    },
+    {
+      "stock_id": "2603",
+      "stock_name": "長榮",
+      "entry_date": "2026-12-02",
+      "entry_price": 256.0,
+      "latest_price": 261.0,
+      "latest_pct": 1.95,
+      "latest_date": "2026-12-09",
+      "days_tracked": 8
+    },
+    {
+      "stock_id": "00403A",
+      "stock_name": "主動統一升級50",
+      "entry_date": "2026-11-30",
+      "entry_price": 8.51,
+      "latest_price": 8.0,
+      "latest_pct": -5.99,
+      "latest_date": "2026-12-09",
+      "days_tracked": 10
+    },
+    {
+      "stock_id": "0050",
+      "stock_name": "元大台灣50",
+      "entry_date": "2026-11-30",
+      "entry_price": 97.9,
+      "latest_price": 91.75,
+      "latest_pct": -6.28,
+      "latest_date": "2026-12-09",
+      "days_tracked": 10
+    },
+    {
+      "stock_id": "2882",
+      "stock_name": "國泰金",
+      "entry_date": "2026-11-30",
+      "entry_price": 101.5,
+      "latest_price": 96.7,
+      "latest_pct": -4.73,
+      "latest_date": "2026-12-09",
+      "days_tracked": 10
+    },
+    {
+      "stock_id": "2603",
+      "stock_name": "長榮",
+      "entry_date": "2026-11-30",
+      "entry_price": 251.5,
+      "latest_price": 261.0,
+      "latest_pct": 3.78,
+      "latest_date": "2026-12-09",
+      "days_tracked": 10
+    }
+  ],
+  "ai_log": [
+    {
+      "run_date": "2026-12-10",
+      "ai_analysis_time": "2026-12-10 13:00",
+      "ai_analysis": [
+        {
+          "ticker": "2412",
+          "name": "中華電",
+          "verdict": "謹慎觀察",
+          "confidence": "中",
+          "reasons": [
+            "2026-11月營收持平，缺乏成長動能",
+            "電信業務穩定且高股息吸引長線投資者"
+          ],
+          "warning": "營收成長停滯可能影響未來獲利",
+          "next_check": "下月財報",
+          "data_quality": "有限",
+          "net_buy_lots": 11549,
+          "is_etf": false
+        },
+        {
+          "ticker": "009816",
+          "name": "凱基台灣TOP50",
+          "verdict": "謹慎觀察",
+          "confidence": "中",
+          "reasons": [
+            "追蹤台灣TOP50指數，受大盤走勢影響，近期台股波動較大",
+            "缺乏具體營收或新聞資訊，無法確認短期動能"
+          ],
+          "warning": null,
+          "next_check": "一週後",
+          "data_quality": "有限",
+          "net_buy_lots": 9129,
+          "is_etf": true
+        }
+      ],
+      "news_trend": {
+        "summary": "近期新聞聚焦於美聯儲升息與資金成本上升、AI 相關資本支出與供應鏈風險，以及台積電海外佈局與地緣政治衝突。美聯儲加碼升息使美元指數走強、全球債券殖利率上揚，抑制風險偏好，導致台股在升息訊息與輝達財報風波下波動；同時 AI 伺服器與晶片需求持續高漲，資本支出激增，促使半導體與相關供應鏈股價波動，投資者關注資本支出回報與出口管制風險。台積電在美國設廠與缺電議題引發政治爭論，顯示地緣政治風險仍是市場關注焦點，短期內可能影響外資持股與台股資金流向。",
+        "themes": [
+          "升息與資金成本",
+          "AI 資本支出",
+          "台積電海外佈局"
+        ],
+        "headline_count": 89,
+        "source_count": 8,
+        "time": "2026-12-10 13:00"
+      }
+    }
+  ]
+}
