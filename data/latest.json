@@ -68,15 +68,15 @@
     }
   ],
   "news_trend": {
-    "summary": "近期新聞聚焦三大主線：一是美聯儲升息預期與歐洲央行持續加碼，導致全球資金成本上升、美元指數走強，進一步壓抑風險資產，台股受外資資金流出影響呈現波動；二是地緣政治風險升溫，包含美中貿易摩擦、古巴局勢及俄烏衝突延伸的能源供應不確定性，促使投資人偏好避險資產並關注能源與防禦相關產業；三是AI與先進製程熱潮持續推動資本支出，半導體、量子運算與高階伺服器需求增長，雖短期受市場情緒波動影響，但長期看仍是台股科技板塊的成長動能。整體而言，資金面偏向保守，市場情緒偏弱，但科技與能源相關題材仍具吸引力。",
+    "summary": "近期新聞聚焦三大主線：一是AI與半導體產業加速布局，從美國AI立法、GPU供應鏈緊張到台灣資本投入REITs與雲端AI共創計畫，顯示資本支出與技術升級成為市場焦點；二是地緣政治與貿易風險升溫，馬斯克暗指台灣、英國石油資產出售、以及美國擴大量子與AI出口管制，提升美元指數與風險偏好波動，對新興市場資金流向產生壓力；三是台股資金面呈現結構性輪動，資金從傳統藍籌轉向航空、資安與AI相關族群，且台積電相關傳聞與股價波動加劇市場情緒，短期內可能出現震盪整理。",
     "themes": [
-      "升息與資金成本",
+      "AI 產業升溫",
       "地緣政治風險",
-      "AI與先進製程"
+      "資金輪動至新興科技"
     ],
-    "headline_count": 87,
+    "headline_count": 90,
     "source_count": 8,
-    "time": "2026-12-13 13:35"
+    "time": "2026-12-14 13:00"
   },
   "ai_analysis": [
     {
@@ -313,7 +313,7 @@
       "latest_price": 42.7,
       "latest_pct": 0.0,
       "latest_date": "2026-12-11",
-      "days_tracked": 2
+      "days_tracked": 3
     },
     {
       "stock_id": "00712",
@@ -323,7 +323,7 @@
       "latest_price": 6.65,
       "latest_pct": 0.0,
       "latest_date": "2026-12-11",
-      "days_tracked": 2
+      "days_tracked": 3
     },
     {
       "stock_id": "1301",
@@ -333,7 +333,7 @@
       "latest_price": 56.0,
       "latest_pct": 0.0,
       "latest_date": "2026-12-11",
-      "days_tracked": 2
+      "days_tracked": 3
     },
     {
       "stock_id": "1301",
@@ -343,7 +343,7 @@
       "latest_price": 56.0,
       "latest_pct": 0.0,
       "latest_date": "2026-12-11",
-      "days_tracked": 3
+      "days_tracked": 4
     },
     {
       "stock_id": "2002",
@@ -353,7 +353,7 @@
       "latest_price": 17.1,
       "latest_pct": 0.0,
       "latest_date": "2026-12-11",
-      "days_tracked": 3
+      "days_tracked": 4
     },
     {
       "stock_id": "2412",
@@ -363,7 +363,7 @@
       "latest_price": 168.5,
       "latest_pct": 0.0,
       "latest_date": "2026-12-11",
-      "days_tracked": 4
+      "days_tracked": 5
     },
     {
       "stock_id": "009816",
@@ -373,7 +373,7 @@
       "latest_price": 12.71,
       "latest_pct": -6.06,
       "latest_date": "2026-12-11",
-      "days_tracked": 4
+      "days_tracked": 5
     },
     {
       "stock_id": "0052",
@@ -383,7 +383,7 @@
       "latest_price": 49.72,
       "latest_pct": -6.19,
       "latest_date": "2026-12-11",
-      "days_tracked": 5
+      "days_tracked": 6
     },
     {
       "stock_id": "00712",
@@ -393,7 +393,7 @@
       "latest_price": 6.65,
       "latest_pct": 1.06,
       "latest_date": "2026-12-11",
-      "days_tracked": 6
+      "days_tracked": 7
     },
     {
       "stock_id": "00981A",
@@ -403,7 +403,7 @@
       "latest_price": 19.65,
       "latest_pct": -15.05,
       "latest_date": "2026-12-11",
-      "days_tracked": 9
+      "days_tracked": 10
     },
     {
       "stock_id": "00403A",
@@ -413,7 +413,7 @@
       "latest_price": 7.37,
       "latest_pct": -12.57,
       "latest_date": "2026-12-11",
-      "days_tracked": 9
+      "days_tracked": 10
     },
     {
       "stock_id": "00631L",
@@ -422,46 +422,6 @@
       "entry_price": 27.38,
       "latest_price": 21.6,
       "latest_pct": -21.11,
-      "latest_date": "2026-12-11",
-      "days_tracked": 9
-    },
-    {
-      "stock_id": "00981A",
-      "stock_name": "主動統一台股增長",
-      "entry_date": "2026-12-03",
-      "entry_price": 24.15,
-      "latest_price": 19.65,
-      "latest_pct": -18.63,
-      "latest_date": "2026-12-11",
-      "days_tracked": 10
-    },
-    {
-      "stock_id": "00403A",
-      "stock_name": "主動統一升級50",
-      "entry_date": "2026-12-03",
-      "entry_price": 8.71,
-      "latest_price": 7.37,
-      "latest_pct": -15.38,
-      "latest_date": "2026-12-11",
-      "days_tracked": 10
-    },
-    {
-      "stock_id": "00631L",
-      "stock_name": "元大台灣50正2",
-      "entry_date": "2026-12-03",
-      "entry_price": 29.02,
-      "latest_price": 21.6,
-      "latest_pct": -25.57,
-      "latest_date": "2026-12-11",
-      "days_tracked": 10
-    },
-    {
-      "stock_id": "2882",
-      "stock_name": "國泰金",
-      "entry_date": "2026-12-03",
-      "entry_price": 100.5,
-      "latest_price": 93.1,
-      "latest_pct": -7.36,
       "latest_date": "2026-12-11",
       "days_tracked": 10
     }
