@@ -1,0 +1,437 @@
+{
+  "mode": "intersection_top10_per_day",
+  "generated_at_utc": "2026-12-15 11:28:25",
+  "timezone": "Asia/Taipei",
+  "params": {
+    "days": 2,
+    "top_n": 10
+  },
+  "trading_dates": [
+    "2026-12-15",
+    "2026-12-14"
+  ],
+  "count_intersection": 2,
+  "stocks": [
+    {
+      "stock_id": "6505",
+      "stock_name": "台塑化          ",
+      "total_net_buy": 22920,
+      "avg_net_buy": 11460.0,
+      "per_day": {
+        "day1": {
+          "date": "2026-12-15",
+          "rank": 6,
+          "net_buy_lots": 9436
+        },
+        "day2": {
+          "date": "2026-12-14",
+          "rank": 4,
+          "net_buy_lots": 13484
+        }
+      }
+    },
+    {
+      "stock_id": "4958",
+      "stock_name": "臻鼎-KY         ",
+      "total_net_buy": 14986,
+      "avg_net_buy": 7493.0,
+      "per_day": {
+        "day1": {
+          "date": "2026-12-15",
+          "rank": 9,
+          "net_buy_lots": 6712
+        },
+        "day2": {
+          "date": "2026-12-14",
+          "rank": 10,
+          "net_buy_lots": 8274
+        }
+      }
+    }
+  ],
+  "news_trend": {
+    "summary": "近期新聞聚焦三大主線：一是美聯儲鷹派立場趨緩，市場預期利率高位維持，台灣央行升息機率升至半碼，提升債券殖利率並抑制資金流向股市；二是美中科技摩擦升溫，輝達暫停對中AI晶片出貨、出口管制與關稅議題頻現，導致半導體供應鏈不確定性上升，台積電與相關AI產業資本支出受壓；三是全球資本支出與再生能源布局加速，鴻海投入近47億收購綠能、離岸風電標案落定、AI與量子運算等新興科技受資金青睞，提升市場風險偏好。整體而言，利率壓力與地緣科技風險抑制短期股市情緒，然而再生能源與AI相關投資仍支撐資金流入，台股將呈現產業分化走勢。",
+    "themes": [
+      "升息與債券殖利率",
+      "美中科技戰",
+      "再生能源資本支出",
+      "AI與量子投資"
+    ],
+    "headline_count": 90,
+    "source_count": 8,
+    "time": "2026-12-15 19:23"
+  },
+  "ai_analysis": [
+    {
+      "ticker": "6505",
+      "name": "台塑化",
+      "verdict": "謹慎觀察",
+      "confidence": "中",
+      "reasons": [
+        "11月營收持平，缺乏成長動能，短期獲利壓力較大",
+        "發行100億元無擔保公司債充實資金，可支援營運與投資，提升財務彈性"
+      ],
+      "warning": "原油價格波動可能衝擊毛利率",
+      "next_check": "2027-01",
+      "data_quality": "有限",
+      "net_buy_lots": 22920,
+      "is_etf": false
+    },
+    {
+      "ticker": "4958",
+      "name": "臻鼎-KY",
+      "verdict": "謹慎觀察",
+      "confidence": "中",
+      "reasons": [
+        "2026-11月營收約2,024億，較去年同期持平，缺乏成長動能",
+        "無近期正面新聞或新訂單訊息，產業趨勢未顯示明顯利好"
+      ],
+      "warning": "營收停滯可能影響獲利成長",
+      "next_check": "下月營收",
+      "data_quality": "有限",
+      "net_buy_lots": 14986,
+      "is_etf": false
+    }
+  ],
+  "ai_analysis_time": "2026-12-15 19:23",
+  "insti_signal": {
+    "buy": [
+      {
+        "stock_id": "2412",
+        "stock_name": "中華電",
+        "foreign_net": 6486,
+        "trust_net": 1168,
+        "ft_net": 7654,
+        "date": "20261215"
+      },
+      {
+        "stock_id": "0056",
+        "stock_name": "元大高股息",
+        "foreign_net": 153,
+        "trust_net": 2635,
+        "ft_net": 2788,
+        "date": "20261215"
+      },
+      {
+        "stock_id": "2327",
+        "stock_name": "國巨*",
+        "foreign_net": 1578,
+        "trust_net": 506,
+        "ft_net": 2084,
+        "date": "20261215"
+      },
+      {
+        "stock_id": "2855",
+        "stock_name": "統一證",
+        "foreign_net": 1155,
+        "trust_net": 536,
+        "ft_net": 1691,
+        "date": "20261215"
+      },
+      {
+        "stock_id": "3045",
+        "stock_name": "台灣大",
+        "foreign_net": 363,
+        "trust_net": 950,
+        "ft_net": 1313,
+        "date": "20261215"
+      },
+      {
+        "stock_id": "8039",
+        "stock_name": "台虹",
+        "foreign_net": 378,
+        "trust_net": 500,
+        "ft_net": 878,
+        "date": "20261215"
+      },
+      {
+        "stock_id": "2474",
+        "stock_name": "可成",
+        "foreign_net": 300,
+        "trust_net": 454,
+        "ft_net": 754,
+        "date": "20261215"
+      },
+      {
+        "stock_id": "6257",
+        "stock_name": "矽格",
+        "foreign_net": 703,
+        "trust_net": 50,
+        "ft_net": 753,
+        "date": "20261215"
+      },
+      {
+        "stock_id": "2376",
+        "stock_name": "技嘉",
+        "foreign_net": 617,
+        "trust_net": 23,
+        "ft_net": 640,
+        "date": "20261215"
+      },
+      {
+        "stock_id": "3167",
+        "stock_name": "大量",
+        "foreign_net": 588,
+        "trust_net": 6,
+        "ft_net": 594,
+        "date": "20261215"
+      }
+    ],
+    "sell": [
+      {
+        "stock_id": "0050",
+        "stock_name": "元大台灣50",
+        "foreign_net": -40506,
+        "trust_net": -110,
+        "ft_net": -40616,
+        "date": "20261215"
+      },
+      {
+        "stock_id": "1802",
+        "stock_name": "台玻",
+        "foreign_net": -19156,
+        "trust_net": -42,
+        "ft_net": -19198,
+        "date": "20261215"
+      },
+      {
+        "stock_id": "2330",
+        "stock_name": "台積電",
+        "foreign_net": -9502,
+        "trust_net": -1144,
+        "ft_net": -10646,
+        "date": "20261215"
+      },
+      {
+        "stock_id": "2303",
+        "stock_name": "聯電",
+        "foreign_net": -4242,
+        "trust_net": -3538,
+        "ft_net": -7780,
+        "date": "20261215"
+      },
+      {
+        "stock_id": "2002",
+        "stock_name": "中鋼",
+        "foreign_net": -5869,
+        "trust_net": -454,
+        "ft_net": -6323,
+        "date": "20261215"
+      },
+      {
+        "stock_id": "2801",
+        "stock_name": "彰銀",
+        "foreign_net": -5243,
+        "trust_net": -678,
+        "ft_net": -5921,
+        "date": "20261215"
+      },
+      {
+        "stock_id": "2892",
+        "stock_name": "第一金",
+        "foreign_net": -4218,
+        "trust_net": -638,
+        "ft_net": -4856,
+        "date": "20261215"
+      },
+      {
+        "stock_id": "1605",
+        "stock_name": "華新",
+        "foreign_net": -4027,
+        "trust_net": -190,
+        "ft_net": -4217,
+        "date": "20261215"
+      },
+      {
+        "stock_id": "9904",
+        "stock_name": "寶成",
+        "foreign_net": -3459,
+        "trust_net": -159,
+        "ft_net": -3618,
+        "date": "20261215"
+      },
+      {
+        "stock_id": "5880",
+        "stock_name": "合庫金",
+        "foreign_net": -3508,
+        "trust_net": -75,
+        "ft_net": -3583,
+        "date": "20261215"
+      }
+    ],
+    "date": "20261215"
+  },
+  "insti_signal_date": "2026-12-15",
+  "market_insti": {
+    "date": "20261215",
+    "unit": "億元",
+    "trust_buy": 117.63,
+    "trust_sell": 331.62,
+    "trust_net": -213.99,
+    "foreign_buy": 2520.49,
+    "foreign_sell": 2610.26,
+    "foreign_net": -89.77
+  },
+  "watchlist_summary": [
+    {
+      "stock_id": "6505",
+      "stock_name": "台塑化",
+      "entry_date": "2026-12-15",
+      "entry_price": 70.9,
+      "latest_price": 70.9,
+      "latest_pct": 0.0,
+      "latest_date": "2026-12-15",
+      "days_tracked": 0
+    },
+    {
+      "stock_id": "4958",
+      "stock_name": "臻鼎-KY",
+      "entry_date": "2026-12-15",
+      "entry_price": 269.5,
+      "latest_price": 269.5,
+      "latest_pct": 0.0,
+      "latest_date": "2026-12-15",
+      "days_tracked": 0
+    },
+    {
+      "stock_id": "2618",
+      "stock_name": "長榮航",
+      "entry_date": "2026-12-11",
+      "entry_price": 42.7,
+      "latest_price": 43.35,
+      "latest_pct": 1.52,
+      "latest_date": "2026-12-15",
+      "days_tracked": 4
+    },
+    {
+      "stock_id": "00712",
+      "stock_name": "復華富時不動產",
+      "entry_date": "2026-12-11",
+      "entry_price": 6.65,
+      "latest_price": 6.85,
+      "latest_pct": 3.01,
+      "latest_date": "2026-12-15",
+      "days_tracked": 4
+    },
+    {
+      "stock_id": "1301",
+      "stock_name": "台塑",
+      "entry_date": "2026-12-11",
+      "entry_price": 56.0,
+      "latest_price": 54.1,
+      "latest_pct": -3.39,
+      "latest_date": "2026-12-15",
+      "days_tracked": 4
+    },
+    {
+      "stock_id": "1301",
+      "stock_name": "台塑",
+      "entry_date": "2026-12-10",
+      "entry_price": 56.0,
+      "latest_price": 54.1,
+      "latest_pct": -3.39,
+      "latest_date": "2026-12-15",
+      "days_tracked": 5
+    },
+    {
+      "stock_id": "2002",
+      "stock_name": "中鋼",
+      "entry_date": "2026-12-10",
+      "entry_price": 17.1,
+      "latest_price": 16.95,
+      "latest_pct": -0.88,
+      "latest_date": "2026-12-15",
+      "days_tracked": 5
+    },
+    {
+      "stock_id": "2412",
+      "stock_name": "中華電",
+      "entry_date": "2026-12-09",
+      "entry_price": 168.5,
+      "latest_price": 172.5,
+      "latest_pct": 2.37,
+      "latest_date": "2026-12-15",
+      "days_tracked": 6
+    },
+    {
+      "stock_id": "009816",
+      "stock_name": "凱基台灣TOP50",
+      "entry_date": "2026-12-09",
+      "entry_price": 13.53,
+      "latest_price": 12.51,
+      "latest_pct": -7.54,
+      "latest_date": "2026-12-15",
+      "days_tracked": 6
+    },
+    {
+      "stock_id": "0052",
+      "stock_name": "富邦科技",
+      "entry_date": "2026-12-08",
+      "entry_price": 53.0,
+      "latest_price": 49.19,
+      "latest_pct": -7.19,
+      "latest_date": "2026-12-15",
+      "days_tracked": 7
+    },
+    {
+      "stock_id": "00712",
+      "stock_name": "復華富時不動產",
+      "entry_date": "2026-12-07",
+      "entry_price": 6.58,
+      "latest_price": 6.85,
+      "latest_pct": 4.1,
+      "latest_date": "2026-12-15",
+      "days_tracked": 8
+    }
+  ],
+  "ai_log": [
+    {
+      "run_date": "2026-12-15",
+      "ai_analysis_time": "2026-12-15 19:23",
+      "ai_analysis": [
+        {
+          "ticker": "6505",
+          "name": "台塑化",
+          "verdict": "謹慎觀察",
+          "confidence": "中",
+          "reasons": [
+            "11月營收持平，缺乏成長動能，短期獲利壓力較大",
+            "發行100億元無擔保公司債充實資金，可支援營運與投資，提升財務彈性"
+          ],
+          "warning": "原油價格波動可能衝擊毛利率",
+          "next_check": "2027-01",
+          "data_quality": "有限",
+          "net_buy_lots": 22920,
+          "is_etf": false
+        },
+        {
+          "ticker": "4958",
+          "name": "臻鼎-KY",
+          "verdict": "謹慎觀察",
+          "confidence": "中",
+          "reasons": [
+            "2026-11月營收約2,024億，較去年同期持平，缺乏成長動能",
+            "無近期正面新聞或新訂單訊息，產業趨勢未顯示明顯利好"
+          ],
+          "warning": "營收停滯可能影響獲利成長",
+          "next_check": "下月營收",
+          "data_quality": "有限",
+          "net_buy_lots": 14986,
+          "is_etf": false
+        }
+      ],
+      "news_trend": {
+        "summary": "近期新聞聚焦三大主線：一是美聯儲鷹派立場趨緩，市場預期利率高位維持，台灣央行升息機率升至半碼，提升債券殖利率並抑制資金流向股市；二是美中科技摩擦升溫，輝達暫停對中AI晶片出貨、出口管制與關稅議題頻現，導致半導體供應鏈不確定性上升，台積電與相關AI產業資本支出受壓；三是全球資本支出與再生能源布局加速，鴻海投入近47億收購綠能、離岸風電標案落定、AI與量子運算等新興科技受資金青睞，提升市場風險偏好。整體而言，利率壓力與地緣科技風險抑制短期股市情緒，然而再生能源與AI相關投資仍支撐資金流入，台股將呈現產業分化走勢。",
+        "themes": [
+          "升息與債券殖利率",
+          "美中科技戰",
+          "再生能源資本支出",
+          "AI與量子投資"
+        ],
+        "headline_count": 90,
+        "source_count": 8,
+        "time": "2026-12-15 19:23"
+      }
+    }
+  ]
+}
