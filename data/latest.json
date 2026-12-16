@@ -50,16 +50,16 @@
     }
   ],
   "news_trend": {
-    "summary": "近期新聞聚焦三大主線：一是美聯儲鷹派立場趨緩，市場預期利率高位維持，台灣央行升息機率升至半碼，提升債券殖利率並抑制資金流向股市；二是美中科技摩擦升溫，輝達暫停對中AI晶片出貨、出口管制與關稅議題頻現，導致半導體供應鏈不確定性上升，台積電與相關AI產業資本支出受壓；三是全球資本支出與再生能源布局加速，鴻海投入近47億收購綠能、離岸風電標案落定、AI與量子運算等新興科技受資金青睞，提升市場風險偏好。整體而言，利率壓力與地緣科技風險抑制短期股市情緒，然而再生能源與AI相關投資仍支撐資金流入，台股將呈現產業分化走勢。",
+    "summary": "近期新聞聚焦三大主線：一是全球製造業與服務業PMI回升，顯示供需改善，但原油大跌與美元走弱仍帶來通膨與能源成本不確定性；二是美國聯準會升息預期延後，債券市場資金流向十年期殖利率回落，同時歐盟與英國鋼鐵關稅緩和，顯示地緣政治風險緩解但貿易政策仍具變數；三是AI與先進半導體產業持續發酵，輝達供應鏈調整、台積電與其他晶片股受資本支出與AI伺服器需求提振，帶動科技股波動與資金偏好。整體而言，市場情緒在經濟數據回暖與政策寬鬆預期間搖擺，台股受科技股領漲與資金流入支撐，短期波動仍偏高。",
     "themes": [
-      "升息與債券殖利率",
-      "美中科技戰",
-      "再生能源資本支出",
-      "AI與量子投資"
+      "製造業回暖",
+      "升息預期延後",
+      "AI 產業擴張",
+      "貿易關稅緩和"
     ],
-    "headline_count": 90,
+    "headline_count": 93,
     "source_count": 8,
-    "time": "2026-12-15 19:23"
+    "time": "2026-12-16 14:57"
   },
   "ai_analysis": [
     {
@@ -281,7 +281,7 @@
       "latest_price": 70.9,
       "latest_pct": 0.0,
       "latest_date": "2026-12-15",
-      "days_tracked": 0
+      "days_tracked": 1
     },
     {
       "stock_id": "4958",
@@ -291,7 +291,7 @@
       "latest_price": 269.5,
       "latest_pct": 0.0,
       "latest_date": "2026-12-15",
-      "days_tracked": 0
+      "days_tracked": 1
     },
     {
       "stock_id": "2618",
@@ -301,7 +301,7 @@
       "latest_price": 43.35,
       "latest_pct": 1.52,
       "latest_date": "2026-12-15",
-      "days_tracked": 4
+      "days_tracked": 5
     },
     {
       "stock_id": "00712",
@@ -311,7 +311,7 @@
       "latest_price": 6.85,
       "latest_pct": 3.01,
       "latest_date": "2026-12-15",
-      "days_tracked": 4
+      "days_tracked": 5
     },
     {
       "stock_id": "1301",
@@ -321,7 +321,7 @@
       "latest_price": 54.1,
       "latest_pct": -3.39,
       "latest_date": "2026-12-15",
-      "days_tracked": 4
+      "days_tracked": 5
     },
     {
       "stock_id": "1301",
@@ -331,7 +331,7 @@
       "latest_price": 54.1,
       "latest_pct": -3.39,
       "latest_date": "2026-12-15",
-      "days_tracked": 5
+      "days_tracked": 6
     },
     {
       "stock_id": "2002",
@@ -341,7 +341,7 @@
       "latest_price": 16.95,
       "latest_pct": -0.88,
       "latest_date": "2026-12-15",
-      "days_tracked": 5
+      "days_tracked": 6
     },
     {
       "stock_id": "2412",
@@ -351,7 +351,7 @@
       "latest_price": 172.5,
       "latest_pct": 2.37,
       "latest_date": "2026-12-15",
-      "days_tracked": 6
+      "days_tracked": 7
     },
     {
       "stock_id": "009816",
@@ -361,7 +361,7 @@
       "latest_price": 12.51,
       "latest_pct": -7.54,
       "latest_date": "2026-12-15",
-      "days_tracked": 6
+      "days_tracked": 7
     },
     {
       "stock_id": "0052",
@@ -371,7 +371,7 @@
       "latest_price": 49.19,
       "latest_pct": -7.19,
       "latest_date": "2026-12-15",
-      "days_tracked": 7
+      "days_tracked": 8
     },
     {
       "stock_id": "00712",
@@ -381,7 +381,7 @@
       "latest_price": 6.85,
       "latest_pct": 4.1,
       "latest_date": "2026-12-15",
-      "days_tracked": 8
+      "days_tracked": 9
     }
   ]
 }
