@@ -50,15 +50,15 @@
     }
   ],
   "news_trend": {
-    "summary": "近期新聞聚焦三大主線：一是美歐日央行持續升息，導致美元指數走強、風險資產承壓，市場資金偏好轉向避險資產；二是AI與半導體產業加速布局，從Kioxia、台積電到美光、NVIDIA晶片供應鏈皆出現供需緊張與資本支出擴張，同時伴隨資安與供應鏈安全風險；三是地緣政治不確定性升高，包含美國對AI監管合作、俄烏衝突延燒、日韓地震等因素，提升全球供應鏈波動與政策風險。對台股而言，科技股受AI資本支出刺激仍具成長動能，但升息與地緣緊張可能抑制整體市場情緒，導致波動加大，投資人需關注美元走勢與風險偏好變化。",
+    "summary": "近期新聞聚焦美國升息後通膨走向與PCE指標，影響資金風險偏好轉向債券避險；同時美國加碼AI與半導體出口管制，導致台灣相關供應鏈面臨關稅與合規風險，企業資本支出與研發投入受限。地緣政治方面，俄烏衝突延燒、印度與中東安全事件升溫，加劇能源供應不確定性，進一步推高油氣價格。上述因素共同壓縮台股估值，AI與高階製程相關股雖有短期資金流入，但整體市場情緒偏向觀望與防禦。",
     "themes": [
-      "升息與美元走勢",
-      "AI與半導體投資",
-      "地緣政治風險"
+      "升息與通膨走向",
+      "AI與半導體出口管制",
+      "地緣政治能源風險"
     ],
-    "headline_count": 93,
+    "headline_count": 88,
     "source_count": 8,
-    "time": "2026-12-19 02:51"
+    "time": "2026-12-20 02:21"
   },
   "ai_analysis": [
     {
@@ -280,7 +280,7 @@
       "latest_price": 52.8,
       "latest_pct": 0.0,
       "latest_date": "2026-12-18",
-      "days_tracked": 1
+      "days_tracked": 2
     },
     {
       "stock_id": "00631L",
@@ -290,7 +290,7 @@
       "latest_price": 23.79,
       "latest_pct": 0.0,
       "latest_date": "2026-12-18",
-      "days_tracked": 1
+      "days_tracked": 2
     },
     {
       "stock_id": "00406A",
@@ -300,7 +300,7 @@
       "latest_price": 6.34,
       "latest_pct": -2.01,
       "latest_date": "2026-12-18",
-      "days_tracked": 2
+      "days_tracked": 3
     },
     {
       "stock_id": "2891",
@@ -310,7 +310,7 @@
       "latest_price": 52.8,
       "latest_pct": -3.3,
       "latest_date": "2026-12-18",
-      "days_tracked": 2
+      "days_tracked": 3
     },
     {
       "stock_id": "1402",
@@ -320,7 +320,7 @@
       "latest_price": 26.05,
       "latest_pct": 3.37,
       "latest_date": "2026-12-18",
-      "days_tracked": 2
+      "days_tracked": 3
     },
     {
       "stock_id": "2618",
@@ -330,7 +330,7 @@
       "latest_price": 45.05,
       "latest_pct": 1.58,
       "latest_date": "2026-12-18",
-      "days_tracked": 3
+      "days_tracked": 4
     },
     {
       "stock_id": "00632R",
@@ -340,7 +340,7 @@
       "latest_price": 11.37,
       "latest_pct": -4.05,
       "latest_date": "2026-12-18",
-      "days_tracked": 3
+      "days_tracked": 4
     },
     {
       "stock_id": "6505",
@@ -350,7 +350,7 @@
       "latest_price": 72.3,
       "latest_pct": 1.97,
       "latest_date": "2026-12-18",
-      "days_tracked": 4
+      "days_tracked": 5
     },
     {
       "stock_id": "4958",
@@ -360,7 +360,7 @@
       "latest_price": 294.0,
       "latest_pct": 9.09,
       "latest_date": "2026-12-18",
-      "days_tracked": 4
+      "days_tracked": 5
     },
     {
       "stock_id": "2618",
@@ -370,7 +370,7 @@
       "latest_price": 45.05,
       "latest_pct": 5.5,
       "latest_date": "2026-12-18",
-      "days_tracked": 8
+      "days_tracked": 9
     },
     {
       "stock_id": "00712",
@@ -380,7 +380,7 @@
       "latest_price": 6.43,
       "latest_pct": -3.31,
       "latest_date": "2026-12-18",
-      "days_tracked": 8
+      "days_tracked": 9
     },
     {
       "stock_id": "1301",
@@ -390,7 +390,7 @@
       "latest_price": 57.7,
       "latest_pct": 3.04,
       "latest_date": "2026-12-18",
-      "days_tracked": 8
+      "days_tracked": 9
     },
     {
       "stock_id": "1301",
@@ -400,7 +400,7 @@
       "latest_price": 57.7,
       "latest_pct": 3.04,
       "latest_date": "2026-12-18",
-      "days_tracked": 9
+      "days_tracked": 10
     },
     {
       "stock_id": "2002",
@@ -409,26 +409,6 @@
       "entry_price": 17.1,
       "latest_price": 17.5,
       "latest_pct": 2.34,
-      "latest_date": "2026-12-18",
-      "days_tracked": 9
-    },
-    {
-      "stock_id": "2412",
-      "stock_name": "中華電",
-      "entry_date": "2026-12-09",
-      "entry_price": 168.5,
-      "latest_price": 172.5,
-      "latest_pct": 2.37,
-      "latest_date": "2026-12-18",
-      "days_tracked": 10
-    },
-    {
-      "stock_id": "009816",
-      "stock_name": "凱基台灣TOP50",
-      "entry_date": "2026-12-09",
-      "entry_price": 13.53,
-      "latest_price": 13.2,
-      "latest_pct": -2.44,
       "latest_date": "2026-12-18",
       "days_tracked": 10
     }
