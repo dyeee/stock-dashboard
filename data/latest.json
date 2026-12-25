@@ -122,15 +122,15 @@
     }
   ],
   "news_trend": {
-    "summary": "美中貿易休戰延長與美國晶片出口管制法案推動，提升市場風險偏好，使美股在聖誕節期間多收高，資金流向美指數與防禦型ETF；同時AI與半導體資本支出持續升溫，企業加速修補資安漏洞與採購AI伺服器，推升進口與經常帳赤字；台灣方面，國安基金持續護盤但成效有限，台股仍受全球科技股波動影響，短線震盪偏弱，投資人情緒偏謹慎。",
+    "summary": "近期新聞聚焦美國人口增長放緩與通膨升溫，促使市場對升息與美元指數走強形成共識；同時美中貿易休戰延長與美國晶片出口管制升級，加劇地緣政治風險，衝擊半導體供應鏈與台灣相關產業；AI 與先進製程持續成為資本支出焦點，從Neuralink到AI 軟體自動化顯示技術創新加速，提升資金風險偏好。綜合看，升息壓力與科技政策不確定性將使台股波動加大，投資人情緒偏向防禦與選股分散。",
     "themes": [
-      "美中貿易休戰",
-      "AI 資本支出",
-      "台股護盤成效"
+      "升息與美元走勢",
+      "美中科技與貿易戰",
+      "AI 與先進製程"
     ],
-    "headline_count": 92,
+    "headline_count": 88,
     "source_count": 8,
-    "time": "2026-12-25 03:57"
+    "time": "2026-12-26 03:47"
   },
   "ai_analysis": [
     {
@@ -412,7 +412,7 @@
       "latest_price": 36.65,
       "latest_pct": 0.0,
       "latest_date": "2026-12-24",
-      "days_tracked": 1
+      "days_tracked": 2
     },
     {
       "stock_id": "2891",
@@ -422,7 +422,7 @@
       "latest_price": 56.4,
       "latest_pct": 0.0,
       "latest_date": "2026-12-24",
-      "days_tracked": 1
+      "days_tracked": 2
     },
     {
       "stock_id": "2886",
@@ -432,7 +432,7 @@
       "latest_price": 42.7,
       "latest_pct": 0.0,
       "latest_date": "2026-12-24",
-      "days_tracked": 1
+      "days_tracked": 2
     },
     {
       "stock_id": "1303",
@@ -442,7 +442,7 @@
       "latest_price": 183.5,
       "latest_pct": 0.0,
       "latest_date": "2026-12-24",
-      "days_tracked": 1
+      "days_tracked": 2
     },
     {
       "stock_id": "2618",
@@ -452,7 +452,7 @@
       "latest_price": 45.6,
       "latest_pct": 0.0,
       "latest_date": "2026-12-24",
-      "days_tracked": 1
+      "days_tracked": 2
     },
     {
       "stock_id": "2890",
@@ -462,7 +462,7 @@
       "latest_price": 32.65,
       "latest_pct": 0.0,
       "latest_date": "2026-12-24",
-      "days_tracked": 1
+      "days_tracked": 2
     },
     {
       "stock_id": "2880",
@@ -472,7 +472,7 @@
       "latest_price": 36.65,
       "latest_pct": 3.39,
       "latest_date": "2026-12-24",
-      "days_tracked": 2
+      "days_tracked": 3
     },
     {
       "stock_id": "2891",
@@ -482,7 +482,7 @@
       "latest_price": 56.4,
       "latest_pct": 2.17,
       "latest_date": "2026-12-24",
-      "days_tracked": 2
+      "days_tracked": 3
     },
     {
       "stock_id": "2886",
@@ -492,7 +492,7 @@
       "latest_price": 42.7,
       "latest_pct": 0.0,
       "latest_date": "2026-12-24",
-      "days_tracked": 2
+      "days_tracked": 3
     },
     {
       "stock_id": "2618",
@@ -502,7 +502,7 @@
       "latest_price": 45.6,
       "latest_pct": -0.22,
       "latest_date": "2026-12-24",
-      "days_tracked": 2
+      "days_tracked": 3
     },
     {
       "stock_id": "1303",
@@ -512,7 +512,7 @@
       "latest_price": 183.5,
       "latest_pct": 0.0,
       "latest_date": "2026-12-24",
-      "days_tracked": 2
+      "days_tracked": 3
     },
     {
       "stock_id": "2105",
@@ -522,7 +522,7 @@
       "latest_price": 29.95,
       "latest_pct": 8.12,
       "latest_date": "2026-12-24",
-      "days_tracked": 2
+      "days_tracked": 3
     },
     {
       "stock_id": "2880",
@@ -532,7 +532,7 @@
       "latest_price": 36.65,
       "latest_pct": 5.32,
       "latest_date": "2026-12-24",
-      "days_tracked": 3
+      "days_tracked": 4
     },
     {
       "stock_id": "2891",
@@ -542,7 +542,7 @@
       "latest_price": 56.4,
       "latest_pct": 2.36,
       "latest_date": "2026-12-24",
-      "days_tracked": 3
+      "days_tracked": 4
     },
     {
       "stock_id": "2886",
@@ -552,7 +552,7 @@
       "latest_price": 42.7,
       "latest_pct": 1.18,
       "latest_date": "2026-12-24",
-      "days_tracked": 3
+      "days_tracked": 4
     },
     {
       "stock_id": "2618",
@@ -562,7 +562,7 @@
       "latest_price": 45.6,
       "latest_pct": -2.46,
       "latest_date": "2026-12-24",
-      "days_tracked": 3
+      "days_tracked": 4
     },
     {
       "stock_id": "1303",
@@ -572,7 +572,7 @@
       "latest_price": 183.5,
       "latest_pct": -3.93,
       "latest_date": "2026-12-24",
-      "days_tracked": 3
+      "days_tracked": 4
     },
     {
       "stock_id": "2880",
@@ -582,7 +582,7 @@
       "latest_price": 36.65,
       "latest_pct": 1.81,
       "latest_date": "2026-12-24",
-      "days_tracked": 4
+      "days_tracked": 5
     },
     {
       "stock_id": "2891",
@@ -592,7 +592,7 @@
       "latest_price": 56.4,
       "latest_pct": 1.99,
       "latest_date": "2026-12-24",
-      "days_tracked": 4
+      "days_tracked": 5
     },
     {
       "stock_id": "2886",
@@ -602,7 +602,7 @@
       "latest_price": 42.7,
       "latest_pct": -3.72,
       "latest_date": "2026-12-24",
-      "days_tracked": 4
+      "days_tracked": 5
     },
     {
       "stock_id": "2618",
@@ -612,7 +612,7 @@
       "latest_price": 45.6,
       "latest_pct": -4.3,
       "latest_date": "2026-12-24",
-      "days_tracked": 4
+      "days_tracked": 5
     },
     {
       "stock_id": "2890",
@@ -622,7 +622,7 @@
       "latest_price": 32.65,
       "latest_pct": -4.11,
       "latest_date": "2026-12-24",
-      "days_tracked": 4
+      "days_tracked": 5
     },
     {
       "stock_id": "2887",
@@ -632,7 +632,7 @@
       "latest_price": 32.1,
       "latest_pct": 1.26,
       "latest_date": "2026-12-24",
-      "days_tracked": 4
+      "days_tracked": 5
     },
     {
       "stock_id": "2891",
@@ -642,7 +642,7 @@
       "latest_price": 56.4,
       "latest_pct": 6.82,
       "latest_date": "2026-12-24",
-      "days_tracked": 7
+      "days_tracked": 8
     },
     {
       "stock_id": "00631L",
@@ -652,7 +652,7 @@
       "latest_price": 23.46,
       "latest_pct": -1.39,
       "latest_date": "2026-12-24",
-      "days_tracked": 7
+      "days_tracked": 8
     },
     {
       "stock_id": "00406A",
@@ -662,7 +662,7 @@
       "latest_price": 6.02,
       "latest_pct": -6.96,
       "latest_date": "2026-12-24",
-      "days_tracked": 8
+      "days_tracked": 9
     },
     {
       "stock_id": "2891",
@@ -672,7 +672,7 @@
       "latest_price": 56.4,
       "latest_pct": 3.3,
       "latest_date": "2026-12-24",
-      "days_tracked": 8
+      "days_tracked": 9
     },
     {
       "stock_id": "1402",
@@ -682,7 +682,7 @@
       "latest_price": 26.65,
       "latest_pct": 5.75,
       "latest_date": "2026-12-24",
-      "days_tracked": 8
+      "days_tracked": 9
     },
     {
       "stock_id": "2618",
@@ -692,7 +692,7 @@
       "latest_price": 45.6,
       "latest_pct": 2.82,
       "latest_date": "2026-12-24",
-      "days_tracked": 9
+      "days_tracked": 10
     },
     {
       "stock_id": "00632R",
@@ -701,26 +701,6 @@
       "entry_price": 11.85,
       "latest_price": 11.39,
       "latest_pct": -3.88,
-      "latest_date": "2026-12-24",
-      "days_tracked": 9
-    },
-    {
-      "stock_id": "6505",
-      "stock_name": "台塑化",
-      "entry_date": "2026-12-15",
-      "entry_price": 70.9,
-      "latest_price": 76.6,
-      "latest_pct": 8.04,
-      "latest_date": "2026-12-24",
-      "days_tracked": 10
-    },
-    {
-      "stock_id": "4958",
-      "stock_name": "臻鼎-KY",
-      "entry_date": "2026-12-15",
-      "entry_price": 269.5,
-      "latest_price": 262.5,
-      "latest_pct": -2.6,
       "latest_date": "2026-12-24",
       "days_tracked": 10
     }
