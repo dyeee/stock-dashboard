@@ -1,0 +1,635 @@
+{
+  "mode": "intersection_top10_per_day",
+  "generated_at_utc": "2026-12-30 23:57:30",
+  "timezone": "Asia/Taipei",
+  "params": {
+    "days": 2,
+    "top_n": 10
+  },
+  "trading_dates": [
+    "2026-12-30",
+    "2026-12-29"
+  ],
+  "count_intersection": 2,
+  "stocks": [
+    {
+      "stock_id": "2880",
+      "stock_name": "華南金          ",
+      "total_net_buy": 28359,
+      "avg_net_buy": 14179.5,
+      "per_day": {
+        "day1": {
+          "date": "2026-12-30",
+          "rank": 1,
+          "net_buy_lots": 14900
+        },
+        "day2": {
+          "date": "2026-12-29",
+          "rank": 4,
+          "net_buy_lots": 13459
+        }
+      }
+    },
+    {
+      "stock_id": "2344",
+      "stock_name": "華邦電          ",
+      "total_net_buy": 15482,
+      "avg_net_buy": 7741.0,
+      "per_day": {
+        "day1": {
+          "date": "2026-12-30",
+          "rank": 6,
+          "net_buy_lots": 5774
+        },
+        "day2": {
+          "date": "2026-12-29",
+          "rank": 8,
+          "net_buy_lots": 9708
+        }
+      }
+    }
+  ],
+  "news_trend": {
+    "summary": "美聯儲會議紀錄顯示偏鷹，導致美股連續三日下跌，美元走強與美債殖利率突破5%，提升全球風險偏好成本；同時美國對古巴的軍事威脅升溫，與中國在外匯與晶片供應鏈的政策動作，加劇地緣政治不確定性，進一步壓抑資金流向新興市場。科技面則見AI伺服器需求放緩、晶片製造投資受限與大型科技公司（如Google、SpaceX）面臨監管與AI模型爭議，顯示AI資本支出增速可能放緩。上述因素綜合，使台股情緒偏弱，指數在夜盤大幅回檔，外資雖有短線買回，但整體資金流向仍偏向防禦性資產。",
+    "themes": [
+      "美聯儲升息預期",
+      "美中地緣風險",
+      "AI資本支出"
+    ],
+    "headline_count": 89,
+    "source_count": 8,
+    "time": "2026-12-31 07:51"
+  },
+  "ai_analysis": [
+    {
+      "ticker": "2880",
+      "name": "華南金",
+      "verdict": "謹慎觀察",
+      "confidence": "中",
+      "reasons": [
+        "2026-11月營收持平，缺乏成長動能",
+        "無近期正面新聞或產業利好訊息"
+      ],
+      "warning": "利率上升可能衝擊金融業獲利",
+      "next_check": "下月營收",
+      "data_quality": "有限",
+      "net_buy_lots": 28359,
+      "is_etf": false
+    },
+    {
+      "ticker": "2344",
+      "name": "華邦電",
+      "verdict": "謹慎觀察",
+      "confidence": "中",
+      "reasons": [
+        "2026-11月營收持平，缺乏成長動能",
+        "無近期正面新聞，產業需求訊號不明"
+      ],
+      "warning": "營收停滯可能影響獲利持續性",
+      "next_check": "下季財報",
+      "data_quality": "有限",
+      "net_buy_lots": 15482,
+      "is_etf": false
+    }
+  ],
+  "ai_analysis_time": "2026-12-31 07:51",
+  "insti_signal": {
+    "buy": [
+      {
+        "stock_id": "2609",
+        "stock_name": "陽明",
+        "foreign_net": 6995,
+        "trust_net": 1629,
+        "ft_net": 8624,
+        "date": "20261230"
+      },
+      {
+        "stock_id": "2603",
+        "stock_name": "長榮",
+        "foreign_net": 5548,
+        "trust_net": 1165,
+        "ft_net": 6713,
+        "date": "20261230"
+      },
+      {
+        "stock_id": "2344",
+        "stock_name": "華邦電",
+        "foreign_net": 5774,
+        "trust_net": 1,
+        "ft_net": 5775,
+        "date": "20261230"
+      },
+      {
+        "stock_id": "2337",
+        "stock_name": "旺宏",
+        "foreign_net": 3053,
+        "trust_net": 1,
+        "ft_net": 3054,
+        "date": "20261230"
+      },
+      {
+        "stock_id": "2618",
+        "stock_name": "長榮航",
+        "foreign_net": 1460,
+        "trust_net": 946,
+        "ft_net": 2406,
+        "date": "20261230"
+      },
+      {
+        "stock_id": "2606",
+        "stock_name": "裕民",
+        "foreign_net": 1252,
+        "trust_net": 613,
+        "ft_net": 1865,
+        "date": "20261230"
+      },
+      {
+        "stock_id": "2610",
+        "stock_name": "華航",
+        "foreign_net": 722,
+        "trust_net": 1007,
+        "ft_net": 1729,
+        "date": "20261230"
+      },
+      {
+        "stock_id": "6770",
+        "stock_name": "力積電",
+        "foreign_net": 1227,
+        "trust_net": 8,
+        "ft_net": 1235,
+        "date": "20261230"
+      },
+      {
+        "stock_id": "2006",
+        "stock_name": "東和鋼鐵",
+        "foreign_net": 1149,
+        "trust_net": 69,
+        "ft_net": 1218,
+        "date": "20261230"
+      },
+      {
+        "stock_id": "6213",
+        "stock_name": "聯茂",
+        "foreign_net": 966,
+        "trust_net": 220,
+        "ft_net": 1186,
+        "date": "20261230"
+      }
+    ],
+    "sell": [
+      {
+        "stock_id": "2891",
+        "stock_name": "中信金",
+        "foreign_net": -7450,
+        "trust_net": -7919,
+        "ft_net": -15369,
+        "date": "20261230"
+      },
+      {
+        "stock_id": "2303",
+        "stock_name": "聯電",
+        "foreign_net": -4984,
+        "trust_net": -1060,
+        "ft_net": -6044,
+        "date": "20261230"
+      },
+      {
+        "stock_id": "2892",
+        "stock_name": "第一金",
+        "foreign_net": -3460,
+        "trust_net": -1982,
+        "ft_net": -5442,
+        "date": "20261230"
+      },
+      {
+        "stock_id": "2317",
+        "stock_name": "鴻海",
+        "foreign_net": -3404,
+        "trust_net": -718,
+        "ft_net": -4122,
+        "date": "20261230"
+      },
+      {
+        "stock_id": "2489",
+        "stock_name": "瑞軒",
+        "foreign_net": -4094,
+        "trust_net": -7,
+        "ft_net": -4101,
+        "date": "20261230"
+      },
+      {
+        "stock_id": "3231",
+        "stock_name": "緯創",
+        "foreign_net": -900,
+        "trust_net": -3071,
+        "ft_net": -3971,
+        "date": "20261230"
+      },
+      {
+        "stock_id": "2801",
+        "stock_name": "彰銀",
+        "foreign_net": -3890,
+        "trust_net": -10,
+        "ft_net": -3900,
+        "date": "20261230"
+      },
+      {
+        "stock_id": "2105",
+        "stock_name": "正新",
+        "foreign_net": -2934,
+        "trust_net": -317,
+        "ft_net": -3251,
+        "date": "20261230"
+      },
+      {
+        "stock_id": "3029",
+        "stock_name": "零壹",
+        "foreign_net": -3057,
+        "trust_net": -50,
+        "ft_net": -3107,
+        "date": "20261230"
+      },
+      {
+        "stock_id": "3702",
+        "stock_name": "大聯大",
+        "foreign_net": -1032,
+        "trust_net": -1409,
+        "ft_net": -2441,
+        "date": "20261230"
+      }
+    ],
+    "date": "20261230"
+  },
+  "insti_signal_date": "2026-12-30",
+  "market_insti": {
+    "date": "20261230",
+    "unit": "億元",
+    "trust_buy": 210.15,
+    "trust_sell": 190.55,
+    "trust_net": 19.6,
+    "foreign_buy": 1706.43,
+    "foreign_sell": 1870.84,
+    "foreign_net": -164.41
+  },
+  "watchlist_summary": [
+    {
+      "stock_id": "2880",
+      "stock_name": "華南金",
+      "entry_date": "2026-12-30",
+      "entry_price": 36.0,
+      "latest_price": 36.0,
+      "latest_pct": 0.0,
+      "latest_date": "2026-12-30",
+      "days_tracked": 1
+    },
+    {
+      "stock_id": "2344",
+      "stock_name": "華邦電",
+      "entry_date": "2026-12-30",
+      "entry_price": 101.5,
+      "latest_price": 101.5,
+      "latest_pct": 0.0,
+      "latest_date": "2026-12-30",
+      "days_tracked": 1
+    },
+    {
+      "stock_id": "2880",
+      "stock_name": "華南金",
+      "entry_date": "2026-12-29",
+      "entry_price": 36.2,
+      "latest_price": 36.0,
+      "latest_pct": -0.55,
+      "latest_date": "2026-12-30",
+      "days_tracked": 2
+    },
+    {
+      "stock_id": "2891",
+      "stock_name": "中信金",
+      "entry_date": "2026-12-28",
+      "entry_price": 55.7,
+      "latest_price": 58.3,
+      "latest_pct": 4.67,
+      "latest_date": "2026-12-30",
+      "days_tracked": 3
+    },
+    {
+      "stock_id": "2880",
+      "stock_name": "華南金",
+      "entry_date": "2026-12-28",
+      "entry_price": 35.9,
+      "latest_price": 36.0,
+      "latest_pct": 0.28,
+      "latest_date": "2026-12-30",
+      "days_tracked": 3
+    },
+    {
+      "stock_id": "2886",
+      "stock_name": "兆豐金",
+      "entry_date": "2026-12-28",
+      "entry_price": 42.3,
+      "latest_price": 43.15,
+      "latest_pct": 2.01,
+      "latest_date": "2026-12-30",
+      "days_tracked": 3
+    },
+    {
+      "stock_id": "00981A",
+      "stock_name": "主動統一台股增長",
+      "entry_date": "2026-12-28",
+      "entry_price": 19.37,
+      "latest_price": 20.33,
+      "latest_pct": 4.96,
+      "latest_date": "2026-12-30",
+      "days_tracked": 3
+    },
+    {
+      "stock_id": "2618",
+      "stock_name": "長榮航",
+      "entry_date": "2026-12-28",
+      "entry_price": 45.9,
+      "latest_price": 47.5,
+      "latest_pct": 3.49,
+      "latest_date": "2026-12-30",
+      "days_tracked": 3
+    },
+    {
+      "stock_id": "2880",
+      "stock_name": "華南金",
+      "entry_date": "2026-12-24",
+      "entry_price": 36.65,
+      "latest_price": 36.0,
+      "latest_pct": -1.77,
+      "latest_date": "2026-12-30",
+      "days_tracked": 7
+    },
+    {
+      "stock_id": "2891",
+      "stock_name": "中信金",
+      "entry_date": "2026-12-24",
+      "entry_price": 56.4,
+      "latest_price": 58.3,
+      "latest_pct": 3.37,
+      "latest_date": "2026-12-30",
+      "days_tracked": 7
+    },
+    {
+      "stock_id": "2886",
+      "stock_name": "兆豐金",
+      "entry_date": "2026-12-24",
+      "entry_price": 42.7,
+      "latest_price": 43.15,
+      "latest_pct": 1.05,
+      "latest_date": "2026-12-30",
+      "days_tracked": 7
+    },
+    {
+      "stock_id": "1303",
+      "stock_name": "南亞",
+      "entry_date": "2026-12-24",
+      "entry_price": 183.5,
+      "latest_price": 194.0,
+      "latest_pct": 5.72,
+      "latest_date": "2026-12-30",
+      "days_tracked": 7
+    },
+    {
+      "stock_id": "2618",
+      "stock_name": "長榮航",
+      "entry_date": "2026-12-24",
+      "entry_price": 45.6,
+      "latest_price": 47.5,
+      "latest_pct": 4.17,
+      "latest_date": "2026-12-30",
+      "days_tracked": 7
+    },
+    {
+      "stock_id": "2890",
+      "stock_name": "永豐金",
+      "entry_date": "2026-12-24",
+      "entry_price": 32.65,
+      "latest_price": 32.45,
+      "latest_pct": -0.61,
+      "latest_date": "2026-12-30",
+      "days_tracked": 7
+    },
+    {
+      "stock_id": "2880",
+      "stock_name": "華南金",
+      "entry_date": "2026-12-23",
+      "entry_price": 35.45,
+      "latest_price": 36.0,
+      "latest_pct": 1.55,
+      "latest_date": "2026-12-30",
+      "days_tracked": 8
+    },
+    {
+      "stock_id": "2891",
+      "stock_name": "中信金",
+      "entry_date": "2026-12-23",
+      "entry_price": 55.2,
+      "latest_price": 58.3,
+      "latest_pct": 5.62,
+      "latest_date": "2026-12-30",
+      "days_tracked": 8
+    },
+    {
+      "stock_id": "2886",
+      "stock_name": "兆豐金",
+      "entry_date": "2026-12-23",
+      "entry_price": 42.7,
+      "latest_price": 43.15,
+      "latest_pct": 1.05,
+      "latest_date": "2026-12-30",
+      "days_tracked": 8
+    },
+    {
+      "stock_id": "2618",
+      "stock_name": "長榮航",
+      "entry_date": "2026-12-23",
+      "entry_price": 45.7,
+      "latest_price": 47.5,
+      "latest_pct": 3.94,
+      "latest_date": "2026-12-30",
+      "days_tracked": 8
+    },
+    {
+      "stock_id": "1303",
+      "stock_name": "南亞",
+      "entry_date": "2026-12-23",
+      "entry_price": 183.5,
+      "latest_price": 194.0,
+      "latest_pct": 5.72,
+      "latest_date": "2026-12-30",
+      "days_tracked": 8
+    },
+    {
+      "stock_id": "2105",
+      "stock_name": "正新",
+      "entry_date": "2026-12-23",
+      "entry_price": 27.7,
+      "latest_price": 27.95,
+      "latest_pct": 0.9,
+      "latest_date": "2026-12-30",
+      "days_tracked": 8
+    },
+    {
+      "stock_id": "2880",
+      "stock_name": "華南金",
+      "entry_date": "2026-12-22",
+      "entry_price": 34.8,
+      "latest_price": 36.0,
+      "latest_pct": 3.45,
+      "latest_date": "2026-12-30",
+      "days_tracked": 9
+    },
+    {
+      "stock_id": "2891",
+      "stock_name": "中信金",
+      "entry_date": "2026-12-22",
+      "entry_price": 55.1,
+      "latest_price": 58.3,
+      "latest_pct": 5.81,
+      "latest_date": "2026-12-30",
+      "days_tracked": 9
+    },
+    {
+      "stock_id": "2886",
+      "stock_name": "兆豐金",
+      "entry_date": "2026-12-22",
+      "entry_price": 42.2,
+      "latest_price": 43.15,
+      "latest_pct": 2.25,
+      "latest_date": "2026-12-30",
+      "days_tracked": 9
+    },
+    {
+      "stock_id": "2618",
+      "stock_name": "長榮航",
+      "entry_date": "2026-12-22",
+      "entry_price": 46.75,
+      "latest_price": 47.5,
+      "latest_pct": 1.6,
+      "latest_date": "2026-12-30",
+      "days_tracked": 9
+    },
+    {
+      "stock_id": "1303",
+      "stock_name": "南亞",
+      "entry_date": "2026-12-22",
+      "entry_price": 191.0,
+      "latest_price": 194.0,
+      "latest_pct": 1.57,
+      "latest_date": "2026-12-30",
+      "days_tracked": 9
+    },
+    {
+      "stock_id": "2880",
+      "stock_name": "華南金",
+      "entry_date": "2026-12-21",
+      "entry_price": 36.0,
+      "latest_price": 36.0,
+      "latest_pct": 0.0,
+      "latest_date": "2026-12-30",
+      "days_tracked": 10
+    },
+    {
+      "stock_id": "2891",
+      "stock_name": "中信金",
+      "entry_date": "2026-12-21",
+      "entry_price": 55.3,
+      "latest_price": 58.3,
+      "latest_pct": 5.42,
+      "latest_date": "2026-12-30",
+      "days_tracked": 10
+    },
+    {
+      "stock_id": "2886",
+      "stock_name": "兆豐金",
+      "entry_date": "2026-12-21",
+      "entry_price": 44.35,
+      "latest_price": 43.15,
+      "latest_pct": -2.71,
+      "latest_date": "2026-12-30",
+      "days_tracked": 10
+    },
+    {
+      "stock_id": "2618",
+      "stock_name": "長榮航",
+      "entry_date": "2026-12-21",
+      "entry_price": 47.65,
+      "latest_price": 47.5,
+      "latest_pct": -0.31,
+      "latest_date": "2026-12-30",
+      "days_tracked": 10
+    },
+    {
+      "stock_id": "2890",
+      "stock_name": "永豐金",
+      "entry_date": "2026-12-21",
+      "entry_price": 34.05,
+      "latest_price": 32.45,
+      "latest_pct": -4.7,
+      "latest_date": "2026-12-30",
+      "days_tracked": 10
+    },
+    {
+      "stock_id": "2887",
+      "stock_name": "台新新光金",
+      "entry_date": "2026-12-21",
+      "entry_price": 31.7,
+      "latest_price": 31.5,
+      "latest_pct": -0.63,
+      "latest_date": "2026-12-30",
+      "days_tracked": 10
+    }
+  ],
+  "ai_log": [
+    {
+      "run_date": "2026-12-31",
+      "ai_analysis_time": "2026-12-31 07:51",
+      "ai_analysis": [
+        {
+          "ticker": "2880",
+          "name": "華南金",
+          "verdict": "謹慎觀察",
+          "confidence": "中",
+          "reasons": [
+            "2026-11月營收持平，缺乏成長動能",
+            "無近期正面新聞或產業利好訊息"
+          ],
+          "warning": "利率上升可能衝擊金融業獲利",
+          "next_check": "下月營收",
+          "data_quality": "有限",
+          "net_buy_lots": 28359,
+          "is_etf": false
+        },
+        {
+          "ticker": "2344",
+          "name": "華邦電",
+          "verdict": "謹慎觀察",
+          "confidence": "中",
+          "reasons": [
+            "2026-11月營收持平，缺乏成長動能",
+            "無近期正面新聞，產業需求訊號不明"
+          ],
+          "warning": "營收停滯可能影響獲利持續性",
+          "next_check": "下季財報",
+          "data_quality": "有限",
+          "net_buy_lots": 15482,
+          "is_etf": false
+        }
+      ],
+      "news_trend": {
+        "summary": "美聯儲會議紀錄顯示偏鷹，導致美股連續三日下跌，美元走強與美債殖利率突破5%，提升全球風險偏好成本；同時美國對古巴的軍事威脅升溫，與中國在外匯與晶片供應鏈的政策動作，加劇地緣政治不確定性，進一步壓抑資金流向新興市場。科技面則見AI伺服器需求放緩、晶片製造投資受限與大型科技公司（如Google、SpaceX）面臨監管與AI模型爭議，顯示AI資本支出增速可能放緩。上述因素綜合，使台股情緒偏弱，指數在夜盤大幅回檔，外資雖有短線買回，但整體資金流向仍偏向防禦性資產。",
+        "themes": [
+          "美聯儲升息預期",
+          "美中地緣風險",
+          "AI資本支出"
+        ],
+        "headline_count": 89,
+        "source_count": 8,
+        "time": "2026-12-31 07:51"
+      }
+    }
+  ]
+}
