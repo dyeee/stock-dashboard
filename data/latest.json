@@ -50,15 +50,15 @@
     }
   ],
   "news_trend": {
-    "summary": "近期新聞聚焦三大主線：一是美國與全球政策面波動，包含美銅關稅、AI 風潮逆轉警示、晶片出口管制與美國對伊朗可能再度動武，提升地緣政治風險與資金避險情緒；二是科技產業資本支出與創新加速，從輝達自研 AI 模型、AI 伺服器需求、VR/AR 2027 年布局到AI 資安危機與雲端資料主權，顯示高階製程與AI 應用仍是資金熱點；三是台灣經濟與資本市場動向，台灣對外投資大幅成長、券商增資創新高、台積電海外擴廠與資本支出逾600億美元，以及台股封關年漲34% 之預期，顯示本地市場在全球不確定性中仍受資金青睞，情緒偏向風險偏好但亦留意政策與供應鏈衝擊。",
+    "summary": "近期新聞聚焦三大主線：一是AI與資安風險升溫，企業開始以財務損失評估取代單純漏洞計數，且AI 代理攻擊與資安機構預測的七大威脅推升資本支出；二是地緣政治與貿易摩擦加劇，歐洲債務逼近GDP上限、加拿大汽車關稅升至35%、美國州失業系統遭駭及川普跨年聚會牽動美國政治氛圍；三是科技產業資本布局與市場資金流向，輝達投資太空資料中心、特斯拉與賽博汽車推動新型車載AI、台積電持續領先晶圓代工，外資大額買賣台股與ATM提款顯示資金偏好波動。整體而言，AI資安成本上升與地緣政治不確定性提升風險偏好，可能抑制台股短期熱度；但晶圓與AI基礎設施持續受資金青睞，長線仍具支撐。",
     "themes": [
-      "美國政策風險",
-      "AI 產業資本支出",
-      "台股資金流向"
+      "AI 資安成本",
+      "地緣政治風險",
+      "晶圓代工需求"
     ],
     "headline_count": 90,
     "source_count": 8,
-    "time": "2027-01-01 04:54"
+    "time": "2027-01-02 05:18"
   },
   "ai_analysis": [
     {
@@ -280,7 +280,7 @@
       "latest_price": 271.0,
       "latest_pct": 0.0,
       "latest_date": "2026-12-31",
-      "days_tracked": 1
+      "days_tracked": 2
     },
     {
       "stock_id": "2880",
@@ -290,7 +290,7 @@
       "latest_price": 35.45,
       "latest_pct": -1.53,
       "latest_date": "2026-12-31",
-      "days_tracked": 2
+      "days_tracked": 3
     },
     {
       "stock_id": "2344",
@@ -300,7 +300,7 @@
       "latest_price": 98.0,
       "latest_pct": -3.45,
       "latest_date": "2026-12-31",
-      "days_tracked": 2
+      "days_tracked": 3
     },
     {
       "stock_id": "2880",
@@ -310,7 +310,7 @@
       "latest_price": 35.45,
       "latest_pct": -2.07,
       "latest_date": "2026-12-31",
-      "days_tracked": 3
+      "days_tracked": 4
     },
     {
       "stock_id": "2891",
@@ -320,7 +320,7 @@
       "latest_price": 57.9,
       "latest_pct": 3.95,
       "latest_date": "2026-12-31",
-      "days_tracked": 4
+      "days_tracked": 5
     },
     {
       "stock_id": "2880",
@@ -330,7 +330,7 @@
       "latest_price": 35.45,
       "latest_pct": -1.25,
       "latest_date": "2026-12-31",
-      "days_tracked": 4
+      "days_tracked": 5
     },
     {
       "stock_id": "2886",
@@ -340,7 +340,7 @@
       "latest_price": 43.15,
       "latest_pct": 2.01,
       "latest_date": "2026-12-31",
-      "days_tracked": 4
+      "days_tracked": 5
     },
     {
       "stock_id": "00981A",
@@ -350,7 +350,7 @@
       "latest_price": 20.33,
       "latest_pct": 4.96,
       "latest_date": "2026-12-30",
-      "days_tracked": 4
+      "days_tracked": 5
     },
     {
       "stock_id": "2618",
@@ -360,7 +360,7 @@
       "latest_price": 48.8,
       "latest_pct": 6.32,
       "latest_date": "2026-12-31",
-      "days_tracked": 4
+      "days_tracked": 5
     },
     {
       "stock_id": "2880",
@@ -370,7 +370,7 @@
       "latest_price": 35.45,
       "latest_pct": -3.27,
       "latest_date": "2026-12-31",
-      "days_tracked": 8
+      "days_tracked": 9
     },
     {
       "stock_id": "2891",
@@ -380,7 +380,7 @@
       "latest_price": 57.9,
       "latest_pct": 2.66,
       "latest_date": "2026-12-31",
-      "days_tracked": 8
+      "days_tracked": 9
     },
     {
       "stock_id": "2886",
@@ -390,7 +390,7 @@
       "latest_price": 43.15,
       "latest_pct": 1.05,
       "latest_date": "2026-12-31",
-      "days_tracked": 8
+      "days_tracked": 9
     },
     {
       "stock_id": "1303",
@@ -400,7 +400,7 @@
       "latest_price": 181.5,
       "latest_pct": -1.09,
       "latest_date": "2026-12-31",
-      "days_tracked": 8
+      "days_tracked": 9
     },
     {
       "stock_id": "2618",
@@ -410,7 +410,7 @@
       "latest_price": 48.8,
       "latest_pct": 7.02,
       "latest_date": "2026-12-31",
-      "days_tracked": 8
+      "days_tracked": 9
     },
     {
       "stock_id": "2890",
@@ -420,7 +420,7 @@
       "latest_price": 32.6,
       "latest_pct": -0.15,
       "latest_date": "2026-12-31",
-      "days_tracked": 8
+      "days_tracked": 9
     },
     {
       "stock_id": "2880",
@@ -430,7 +430,7 @@
       "latest_price": 35.45,
       "latest_pct": 0.0,
       "latest_date": "2026-12-31",
-      "days_tracked": 9
+      "days_tracked": 10
     },
     {
       "stock_id": "2891",
@@ -440,7 +440,7 @@
       "latest_price": 57.9,
       "latest_pct": 4.89,
       "latest_date": "2026-12-31",
-      "days_tracked": 9
+      "days_tracked": 10
     },
     {
       "stock_id": "2886",
@@ -450,7 +450,7 @@
       "latest_price": 43.15,
       "latest_pct": 1.05,
       "latest_date": "2026-12-31",
-      "days_tracked": 9
+      "days_tracked": 10
     },
     {
       "stock_id": "2618",
@@ -460,7 +460,7 @@
       "latest_price": 48.8,
       "latest_pct": 6.78,
       "latest_date": "2026-12-31",
-      "days_tracked": 9
+      "days_tracked": 10
     },
     {
       "stock_id": "1303",
@@ -470,7 +470,7 @@
       "latest_price": 181.5,
       "latest_pct": -1.09,
       "latest_date": "2026-12-31",
-      "days_tracked": 9
+      "days_tracked": 10
     },
     {
       "stock_id": "2105",
@@ -479,56 +479,6 @@
       "entry_price": 27.7,
       "latest_price": 28.0,
       "latest_pct": 1.08,
-      "latest_date": "2026-12-31",
-      "days_tracked": 9
-    },
-    {
-      "stock_id": "2880",
-      "stock_name": "華南金",
-      "entry_date": "2026-12-22",
-      "entry_price": 34.8,
-      "latest_price": 35.45,
-      "latest_pct": 1.87,
-      "latest_date": "2026-12-31",
-      "days_tracked": 10
-    },
-    {
-      "stock_id": "2891",
-      "stock_name": "中信金",
-      "entry_date": "2026-12-22",
-      "entry_price": 55.1,
-      "latest_price": 57.9,
-      "latest_pct": 5.08,
-      "latest_date": "2026-12-31",
-      "days_tracked": 10
-    },
-    {
-      "stock_id": "2886",
-      "stock_name": "兆豐金",
-      "entry_date": "2026-12-22",
-      "entry_price": 42.2,
-      "latest_price": 43.15,
-      "latest_pct": 2.25,
-      "latest_date": "2026-12-31",
-      "days_tracked": 10
-    },
-    {
-      "stock_id": "2618",
-      "stock_name": "長榮航",
-      "entry_date": "2026-12-22",
-      "entry_price": 46.75,
-      "latest_price": 48.8,
-      "latest_pct": 4.39,
-      "latest_date": "2026-12-31",
-      "days_tracked": 10
-    },
-    {
-      "stock_id": "1303",
-      "stock_name": "南亞",
-      "entry_date": "2026-12-22",
-      "entry_price": 191.0,
-      "latest_price": 181.5,
-      "latest_pct": -4.97,
       "latest_date": "2026-12-31",
       "days_tracked": 10
     }
